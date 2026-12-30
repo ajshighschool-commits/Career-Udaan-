@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#635bdb">
+<title>Career Udaan V3 | કારકિર્દી માર્ગદર્શન</title>
+<style>
+:root{--bg:#f6f7ff;--panel:#fff;--ink:#20213a;--muted:#68708a;--line:#e6e8f3;--brand:#635bdb;--brand2:#8b5cf6;--soft:#eeedff;--green:#159b76;--shadow:0 12px 32px #26316b12}
+[data-theme=dark]{--bg:#111326;--panel:#1b1e36;--ink:#f5f5ff;--muted:#a9aec8;--line:#303450;--brand:#a69cff;--brand2:#c084fc;--soft:#302d53;--green:#5bd6ae;--shadow:0 12px 32px #0004}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,"Noto Sans Gujarati",system-ui,sans-serif;line-height:1.55}button,input,select,textarea{font:inherit}button{cursor:pointer;border:0}.top{position:sticky;top:0;z-index:5;background:var(--panel);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:12px max(4vw,18px);gap:12px}.brand{display:flex;align-items:center;gap:10px;font-weight:850;font-size:20px}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,#635bdb,#f472b6);display:grid;place-items:center;color:white;font-size:23px}.tools{display:flex;gap:8px;align-items:center}.pill,.btn{padding:9px 13px;border-radius:12px;background:var(--soft);color:var(--ink);font-weight:700}.btn.primary{background:var(--brand);color:white}.wrap{max-width:1180px;margin:auto;padding:24px 18px 60px}.hero{border-radius:28px;padding:32px;background:linear-gradient(120deg,#5149c9,#8464e9 58%,#ec83ba);color:#fff;display:grid;grid-template-columns:1.4fr .8fr;gap:20px;overflow:hidden;box-shadow:var(--shadow)}.hero h1{font-size:clamp(30px,5vw,52px);line-height:1.12;margin:10px 0}.hero p{max-width:650px;color:#f1edff}.hero-art{display:grid;place-items:center;font-size:100px;filter:drop-shadow(0 12px 12px #261d6644)}.hero .btn{background:white;color:#5149c9;margin:6px 6px 0 0}.eyebrow{font-size:12px;font-weight:900;letter-spacing:1.2px;text-transform:uppercase;opacity:.8}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}.stat,.card,.sectionbox{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:17px;box-shadow:var(--shadow)}.stat strong{font-size:25px;display:block}.stat span,.muted{color:var(--muted);font-size:13px}.nav{display:flex;gap:8px;overflow:auto;padding:18px 0 8px}.nav button{white-space:nowrap;background:var(--panel);color:var(--muted);border:1px solid var(--line);padding:10px 14px;border-radius:12px;font-weight:750}.nav button.active{background:var(--brand);color:#fff;border-color:var(--brand)}.section{display:none}.section.active{display:block}.head{display:flex;align-items:end;justify-content:space-between;gap:10px;margin:24px 0 14px}.head h2{margin:0;font-size:25px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.career{position:relative;overflow:hidden}.emoji{font-size:34px}.tag{display:inline-block;background:var(--soft);color:var(--brand);padding:4px 9px;border-radius:20px;font-size:11px;font-weight:800;margin:3px 3px 3px 0}.career h3{margin:8px 0 3px}.career p{color:var(--muted);font-size:13px;margin:4px 0 10px}.career .more{color:var(--brand);font-weight:800;background:none;padding:0}.two{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{width:100%;padding:12px 13px;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--ink);outline-color:var(--brand)}.row{display:flex;gap:8px;align-items:center}.row>*{flex:1}.q{padding:14px 0;border-bottom:1px solid var(--line)}.q label{display:block;margin:8px 0;padding:9px 11px;border:1px solid var(--line);border-radius:10px;cursor:pointer}.q label:has(input:checked){border-color:var(--brand);background:var(--soft)}.q input{accent-color:var(--brand)}.result{background:var(--soft);border-radius:14px;padding:14px;margin-top:12px}.poster{min-height:190px;border-radius:18px;padding:20px;color:white;background:linear-gradient(135deg,#f97316,#ec4899 55%,#7c3aed);display:flex;flex-direction:column;justify-content:space-between}.poster:nth-child(2){background:linear-gradient(135deg,#0f9f86,#2563eb)}.poster:nth-child(3){background:linear-gradient(135deg,#0e7490,#7c3aed)}.poster h3{font-size:23px;line-height:1.2;margin:6px 0}.poster .btn{align-self:start;background:#fff;color:#3d347e}.chat{height:310px;overflow:auto;background:var(--bg);border:1px solid var(--line);padding:12px;border-radius:14px;margin:10px 0}.bubble{padding:10px 13px;border-radius:14px;margin:8px 0;max-width:90%;background:var(--panel);border:1px solid var(--line)}.bubble.me{margin-left:auto;background:var(--soft);border-color:transparent}.foot{text-align:center;color:var(--muted);font-size:12px;padding:30px 10px}.modal{position:fixed;inset:0;background:#090b20a8;display:none;place-items:center;padding:18px;z-index:10}.modal.show{display:grid}.modalbox{max-width:620px;width:100%;max-height:85vh;overflow:auto;background:var(--panel);border-radius:20px;padding:22px}.close{float:right;background:var(--soft);color:var(--ink);border-radius:10px;padding:7px 11px}.progress{height:10px;background:var(--line);border-radius:20px;overflow:hidden}.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--brand),#e879b7);width:0%}.hide{display:none!important}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:24px}.hero-art{display:none}.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr}.head{align-items:start;flex-direction:column}.top{padding:10px 12px}.brand{font-size:16px}.tools .pill{padding:7px 9px}}
+@media(max-width:460px){.grid{grid-template-columns:1fr}.wrap{padding:16px 12px 45px}.hero h1{font-size:32px}}
+
+.cc-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:9px;margin:12px 0}
+.cc-options label{display:flex;gap:8px;align-items:center;padding:10px;border:1px solid #7775;border-radius:10px}
+.cc-question{padding:12px;margin:10px 0;border:1px solid #7775;border-radius:12px}
+.cc-question p{font-weight:600;margin:0 0 8px}
+.cc-question label{display:block;padding:6px 0;cursor:pointer}
+
+/* Career Udaan Central Dashboard – refreshed responsive UI */
+.dashboard-shell{margin-top:18px;padding:22px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(145deg,var(--panel),var(--bg));box-shadow:var(--shadow)}
+.dashboard-top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 22px;border-radius:20px;background:linear-gradient(120deg,#4338ca,#7c3aed 58%,#db6aa8);color:#fff;margin-bottom:18px}
+.dashboard-top h2{margin:0;font-size:clamp(22px,3vw,30px)}.dashboard-top p{margin:5px 0 0;color:#eeeaff;font-size:13px}
+.dashboard-role{font-size:12px;font-weight:800;padding:7px 11px;border-radius:30px;background:#ffffff25;border:1px solid #ffffff55;white-space:nowrap}
+.dash-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:14px 0 22px}
+.dash-stat{padding:17px;border:1px solid var(--line);border-radius:17px;background:var(--panel);box-shadow:0 7px 20px #26316b0b;display:flex;align-items:center;gap:12px;min-width:0}
+.dash-stat .ico{width:43px;height:43px;border-radius:14px;display:grid;place-items:center;background:var(--soft);font-size:21px;flex:none}.dash-stat strong{display:block;font-size:25px;line-height:1.15}.dash-stat span{display:block;color:var(--muted);font-size:12px;margin-top:4px}
+.dash-panel{padding:18px;margin:14px 0;border:1px solid var(--line);border-radius:18px;background:var(--panel)}.dash-panel h3{margin:0 0 13px;font-size:18px}.dash-panel-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.dash-table{width:100%;border-collapse:separate;border-spacing:0;min-width:560px;font-size:13px}.dash-table th{padding:12px;text-align:left;background:var(--soft);color:var(--ink);font-weight:800}.dash-table th:first-child{border-radius:10px 0 0 10px}.dash-table th:last-child{border-radius:0 10px 10px 0}.dash-table td{padding:12px;border-bottom:1px solid var(--line)}.dash-table tr:last-child td{border-bottom:0}
+.dash-action{display:flex;gap:8px;flex-wrap:wrap}.dash-empty{padding:24px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:14px;background:var(--bg)}.dash-form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.dash-section-label{font-size:12px;font-weight:850;color:var(--muted);letter-spacing:.5px;text-transform:uppercase;margin-bottom:8px}
+#v3Dashboard{margin-top:16px}#v3Message{margin-top:14px}
+@media(max-width:760px){.dash-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.dashboard-shell{padding:13px}.dashboard-top{padding:17px;align-items:flex-start}.dash-form-grid{grid-template-columns:1fr}}
+@media(max-width:420px){.dash-stats{grid-template-columns:1fr 1fr;gap:8px}.dash-stat{padding:12px;gap:8px}.dash-stat .ico{width:35px;height:35px;font-size:17px}.dash-stat strong{font-size:21px}}
+
+/* Dashboard visual polish v2 */
+.dashboard-shell{padding:clamp(16px,2.2vw,28px);border-radius:28px;background:var(--bg);border-color:color-mix(in srgb,var(--brand) 18%,var(--line));}
+.dashboard-top{position:relative;isolation:isolate;min-height:132px;padding:clamp(22px,3vw,34px);border-radius:24px;background:linear-gradient(115deg,#3730a3 0%,#6d28d9 48%,#c0268b 100%);box-shadow:0 16px 36px #6d28d933;overflow:hidden;}
+.dashboard-top:after{content:'🚀';position:absolute;right:9%;top:50%;transform:translateY(-50%);font-size:82px;opacity:.13;z-index:-1;pointer-events:none}
+.dashboard-top h2{font-weight:850;letter-spacing:-.4px}.dashboard-top .eyebrow{letter-spacing:1.7px;font-size:10px}.dashboard-role{letter-spacing:.4px;background:#ffffff20;backdrop-filter:blur(8px)}
+.dash-stats{gap:14px;margin:18px 0 24px}
+.dash-stat{position:relative;overflow:hidden;min-height:104px;padding:18px;border-radius:20px;background:var(--panel);border:1px solid color-mix(in srgb,var(--brand) 13%,var(--line));box-shadow:0 8px 24px #090b2010;transition:transform .18s ease,box-shadow .18s ease}
+.dash-stat:hover{transform:translateY(-3px);box-shadow:0 14px 28px #090b2020}
+.dash-stat:after{content:'';position:absolute;width:74px;height:74px;border-radius:50%;right:-25px;bottom:-34px;background:var(--soft);opacity:.75}
+.dash-stat .ico{width:48px;height:48px;border-radius:16px;background:linear-gradient(145deg,var(--soft),color-mix(in srgb,var(--brand) 13%,var(--panel)));font-size:23px;box-shadow:inset 0 1px 0 #ffffff55}
+.dash-stat strong{font-size:29px;font-weight:850;letter-spacing:-.7px}.dash-stat span{font-weight:650;font-size:12px}
+.dash-panel{padding:clamp(16px,2vw,23px);margin:16px 0;border-radius:22px;border:1px solid color-mix(in srgb,var(--brand) 13%,var(--line));box-shadow:0 8px 24px #090b200c}
+.dash-panel h3{font-size:18px;font-weight:850;letter-spacing:-.2px}.dash-panel-head{padding-bottom:11px;border-bottom:1px solid var(--line);margin-bottom:16px}
+.dash-panel .result{border:1px solid color-mix(in srgb,var(--brand) 18%,var(--line));background:color-mix(in srgb,var(--soft) 72%,var(--panel));padding:16px;border-radius:16px}
+.dash-panel .field{min-height:46px;border-radius:13px}.dash-panel .btn{min-height:44px;border-radius:13px;padding:10px 17px;font-weight:800}.dash-panel .btn.primary{background:linear-gradient(110deg,#6555df,#8b5cf6);box-shadow:0 6px 14px #6d28d933}
+.dash-table{border-spacing:0 5px;min-width:560px}.dash-table th{font-size:11px;letter-spacing:.35px;text-transform:uppercase;background:var(--soft);padding:13px}.dash-table td{background:var(--bg);padding:14px 13px;border:0}.dash-table tr td:first-child{border-radius:11px 0 0 11px}.dash-table tr td:last-child{border-radius:0 11px 11px 0}
+.dash-empty{padding:30px 18px;border-radius:17px;line-height:1.8}.dash-panel .tag{padding:6px 11px;border-radius:30px;font-size:11px}
+@media(max-width:760px){.dashboard-top{min-height:unset;flex-direction:column}.dashboard-top:after{right:5%;font-size:60px}.dashboard-top .dash-action{width:100%;justify-content:space-between}.dash-stat{min-height:90px}}
+@media(max-width:420px){.dash-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.dash-stat{padding:11px;min-height:88px}.dash-stat .ico{width:36px;height:36px;font-size:18px}.dash-stat strong{font-size:23px}.dashboard-top:after{display:none}}
+
+
+
+/* Career Udaan home page refresh – balanced spacing, wrapped navigation, responsive cards */
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:radial-gradient(ellipse at 12% 0%,#e9eaff 0,transparent 34%),radial-gradient(ellipse at 92% 8%,#fce8f4 0,transparent 28%),var(--bg)}
+.wrap{width:min(100%,1240px);max-width:1240px;padding:28px clamp(14px,3vw,34px) 64px}
+.hero{position:relative;min-height:270px;grid-template-columns:minmax(0,1.55fr) minmax(180px,.65fr);align-items:center;padding:clamp(26px,4vw,48px);border:1px solid #ffffff45;border-radius:30px;background:linear-gradient(118deg,#4841bf 0%,#7354df 52%,#d96eb5 100%);box-shadow:0 18px 44px #5149c92b}
+.hero:after{content:"";position:absolute;width:260px;height:260px;border:1px solid #ffffff24;border-radius:50%;right:7%;top:-105px;box-shadow:0 0 0 30px #ffffff0b,0 0 0 60px #ffffff08;pointer-events:none}
+.hero h1{max-width:760px;font-size:clamp(32px,4.5vw,54px);letter-spacing:-.7px;margin:12px 0 14px}
+.hero p{font-size:clamp(14px,1.35vw,16px);line-height:1.75;max-width:680px;margin-bottom:16px}
+.hero-art{position:relative;z-index:1;font-size:clamp(76px,9vw,112px);min-height:150px}
+.hero .btn{border-radius:13px;padding:11px 16px;box-shadow:0 5px 14px #21165c20;transition:transform .18s,box-shadow .18s}
+.hero .btn:hover{transform:translateY(-2px);box-shadow:0 9px 18px #21165c2b}
+.stats{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:20px 0 22px}
+.stat{min-width:0;min-height:94px;display:flex;flex-direction:column;justify-content:center;padding:17px 19px;border-radius:19px;box-shadow:0 7px 22px #28316b0b;transition:transform .18s,border-color .18s}
+.stat:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--brand) 40%,var(--line))}
+.stat strong{font-size:clamp(23px,2.2vw,29px);line-height:1.2;color:var(--brand)}
+.stat span{font-size:13px;margin-top:5px}
+.nav{display:flex;flex-wrap:wrap;overflow:visible;gap:9px;padding:12px;margin:0 0 24px;border:1px solid var(--line);border-radius:18px;background:color-mix(in srgb,var(--panel) 92%,transparent);box-shadow:0 6px 20px #26316b0a}
+.nav button{flex:0 1 auto;min-height:42px;white-space:normal;text-align:center;line-height:1.35;padding:10px 13px;border-radius:12px;transition:background .18s,color .18s,transform .18s}
+.nav button:hover{transform:translateY(-1px);border-color:var(--brand);color:var(--brand)}
+.nav button.active:hover{color:#fff}
+.head{margin:26px 2px 15px;align-items:center}
+.head h2{font-size:clamp(21px,2.4vw,27px);letter-spacing:-.25px}
+#home>.head:first-child{margin-top:8px}
+#home>.grid:first-of-type{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+#home .card{position:relative;min-width:0;padding:22px;border-radius:20px;box-shadow:0 8px 24px #28316b0c;transition:transform .2s,box-shadow .2s,border-color .2s}
+#home .card:hover{transform:translateY(-3px);box-shadow:0 14px 28px #28316b15;border-color:color-mix(in srgb,var(--brand) 35%,var(--line))}
+#home .card .emoji{width:52px;height:52px;display:grid;place-items:center;border-radius:16px;background:var(--soft);font-size:27px;margin-bottom:12px}
+#home .card h3{font-size:18px;margin:0 0 7px}
+#home .card p{font-size:14px;line-height:1.7;min-height:48px;color:var(--muted)}
+#home .card .btn{margin-top:7px}
+#featured{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+#featured .card,#featured .career{border-radius:18px}
+.section{min-width:0}
+.sectionbox,.card{box-shadow:0 8px 24px #28316b0b}
+@media(max-width:900px){.wrap{padding-top:18px}.hero{min-height:240px}.nav{gap:7px}.nav button{font-size:13px;padding:9px 11px}#featured{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.hero{grid-template-columns:1fr;min-height:0;padding:25px 22px;border-radius:23px}.hero-art{display:none}.hero h1{font-size:clamp(30px,8vw,42px)}.stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.stat{min-height:82px;padding:13px 15px}.nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:10px}.nav button{width:100%;min-width:0;font-size:12px;padding:10px 7px}.head{margin-top:22px}#home>.grid:first-of-type{grid-template-columns:1fr}#home .card p{min-height:0}#featured{grid-template-columns:1fr 1fr}}
+@media(max-width:420px){.wrap{padding-left:11px;padding-right:11px}.stats{gap:8px}.stat{padding:11px;border-radius:15px}.stat span{font-size:11px}.nav{grid-template-columns:1fr 1fr}.nav button{font-size:11px}.hero .btn{font-size:13px;padding:10px 12px}#featured{grid-template-columns:1fr}}
+
+</style></head>
+<body>
+<header class="top"><div class="brand"><div class="logo">🚀</div><span>Career Udaan</span></div><div class="tools"><button class="pill" onclick="showTab('account')" data-gu="🔐 Login" data-en="🔐 Login">🔐 Login</button><button class="pill" id="langBtn">ગુજરાતી</button><button class="pill" id="themeBtn" aria-label="Toggle theme">🌙</button></div></header>
+<main class="wrap">
+<section class="hero"><div><div class="eyebrow" id="heroEyebrow">YOUR FUTURE STARTS HERE</div><h1 id="heroTitle">તમારી રુચિ શોધો,<br>તમારી કારકિર્દી ઘડો!</h1><p id="heroText">ધોરણ 10 અને 12 પછીના અભ્યાસ, કોર્સ અને કારકિર્દીના રસ્તાઓ સરળ ભાષામાં જાણો. પ્રશ્નો ઉકેલો, ગેમ રમો અને આત્મવિશ્વાસથી આગળ વધો.</p><button class="btn" onclick="showTab('test')" id="heroTest">🎯 Career Test શરૂ કરો</button><button class="btn" onclick="showTab('library')" id="heroExplore">કારકિર્દીઓ જુઓ</button></div><div class="hero-art">🧑‍🎓✨</div></section>
+<div class="stats"><div class="stat"><strong id="careerCount">24+</strong><span data-gu="કારકિર્દીના વિકલ્પો" data-en="Career pathways">કારકિર્દીના વિકલ્પો</span></div><div class="stat"><strong id="quizDone">0</strong><span data-gu="પૂર્ણ કરેલ ક્વિઝ" data-en="Quizzes completed">પૂર્ણ કરેલ ક્વિઝ</span></div><div class="stat"><strong id="points">0</strong><span data-gu="તમારા પોઇન્ટ્સ" data-en="Your points">તમારા પોઇન્ટ્સ</span></div><div class="stat"><strong id="savedCount">0</strong><span data-gu="સેવ કરેલી કારકિર્દી" data-en="Saved careers">સેવ કરેલી કારકિર્દી</span></div></div>
+<nav class="nav"><button class="active" data-tab="home" data-gu="🏠 હોમ" data-en="🏠 Home">🏠 હોમ</button><button data-tab="library" data-gu="🧭 કારકિર્દી લાઇબ્રેરી" data-en="🧭 Career Library">🧭 કારકિર્દી લાઇબ્રેરી</button><button data-tab="test" data-gu="🎯 Career Test" data-en="🎯 Career Test">🎯 Career Test</button><button data-tab="game" data-gu="🎮 Career Game" data-en="🎮 Career Game">🎮 Career Game</button><button data-tab="learn" data-gu="📚 શીખો અને ક્વિઝ" data-en="📚 Learn & Quiz">📚 શીખો અને ક્વિઝ</button><button data-tab="ai" data-gu="🤖 AI માર્ગદર્શક" data-en="🤖 AI Guide">🤖 AI માર્ગદર્શક</button><button data-tab="posters" data-gu="🎨 પોસ્ટર ગેલેરી" data-en="🎨 Poster Gallery">🎨 પોસ્ટર ગેલેરી</button><button data-tab="progress" data-gu="📈 પ્રગતિ" data-en="📈 My Progress">📈 પ્રગતિ</button><button data-tab="school" data-gu="🏫 શાળા ડેશબોર્ડ" data-en="🏫 School Dashboard">🏫 શાળા ડેશબોર્ડ</button><button data-tab="account" data-gu="🔐 Login / Central Dashboard" data-en="🔐 Login / Central Dashboard">🔐 Login / Central Dashboard</button>
+<button type="button" data-tab="careerCounselling" data-gu="🧭 Career Counselling" data-en="🧭 Career Counselling">🧭 Career Counselling</button></nav>
+<section id="home" class="section active"><div class="head"><h2 data-gu="તમારી સફર અહીંથી શરૂ કરો" data-en="Start your journey here">તમારી સફર અહીંથી શરૂ કરો</h2><span class="muted" data-gu="પગલું-દર-પગલું માર્ગદર્શન" data-en="Step-by-step guidance">પગલું-દર-પગલું માર્ગદર્શન</span></div><div class="grid">
+<div class="card"><div class="emoji">🧠</div><h3 data-gu="તમારી રુચિ જાણો" data-en="Discover your interests">તમારી રુચિ જાણો</h3><p data-gu="ટૂંકી ક્વિઝથી તમારી પસંદ અને શક્તિઓ ઓળખો." data-en="Use a short quiz to explore your interests and strengths.">ટૂંકી ક્વિઝથી તમારી પસંદ અને શક્તિઓ ઓળખો.</p><button class="btn primary" onclick="showTab('test')" data-gu="ટેસ્ટ આપો" data-en="Take the test">ટેસ્ટ આપો</button></div>
+<div class="card"><div class="emoji">🗺️</div><h3 data-gu="તમારો અભ્યાસ માર્ગ" data-en="Explore study pathways">તમારો અભ્યાસ માર્ગ</h3><p data-gu="ધોરણ 10/12 પછી કયા વિકલ્પો છે તે જાણો." data-en="Understand options after Class 10 or 12.">ધોરણ 10/12 પછી કયા વિકલ્પો છે તે જાણો.</p><button class="btn primary" onclick="showTab('library')" data-gu="શોધો" data-en="Explore">શોધો</button></div>
+<div class="card"><div class="emoji">🏆</div><h3 data-gu="રમો અને શીખો" data-en="Play and learn">રમો અને શીખો</h3><p data-gu="કારકિર્દી સંબંધિત મજેદાર ચેલેન્જ પૂર્ણ કરો." data-en="Complete fun career discovery challenges.">કારકિર્દી સંબંધિત મજેદાર ચેલેન્જ પૂર્ણ કરો.</p><button class="btn primary" onclick="showTab('game')" data-gu="ગેમ રમો" data-en="Play game">ગેમ રમો</button></div></div>
+<div class="head"><h2 data-gu="લોકપ્રિય કારકિર્દી ક્ષેત્રો" data-en="Popular career fields">લોકપ્રિય કારકિર્દી ક્ષેત્રો</h2></div><div class="grid" id="featured"></div></section>
+<section id="library" class="section"><div class="head"><h2 data-gu="કારકિર્દી લાઇબ્રેરી" data-en="Career Library">કારકિર્દી લાઇબ્રેરી</h2><span class="muted" data-gu="તમારી પસંદ મુજબ શોધો" data-en="Find a path that fits you">તમારી પસંદ મુજબ શોધો</span></div><div class="row"><input id="search" class="field" placeholder="કારકિર્દી શોધો / Search careers"><select id="stream" class="field"><option value="all">બધા ક્ષેત્રો / All fields</option><option>Science</option><option>Commerce</option><option>Arts</option><option>Vocational</option><option>Technology</option><option>Other</option></select></div><div class="grid" id="careers" style="margin-top:14px"></div></section>
+<section id="test" class="section"><div class="head"><h2 data-gu="Career Interest Test" data-en="Career Interest Test">Career Interest Test</h2><span class="muted" data-gu="કોઈ સાચો કે ખોટો જવાબ નથી" data-en="There are no right or wrong answers">કોઈ સાચો કે ખોટો જવાબ નથી</span></div><div class="sectionbox"><p data-gu="દરેક પ્રશ્નમાં તમને સૌથી વધુ ગમતો વિકલ્પ પસંદ કરો. પરિણામ તમને વિચારવામાં મદદ કરશે; તે અંતિમ નિર્ણય નથી." data-en="Choose the option you like most. The result is a guide for reflection, not a final decision.">દરેક પ્રશ્નમાં તમને સૌથી વધુ ગમતો વિકલ્પ પસંદ કરો. પરિણામ તમને વિચારવામાં મદદ કરશે; તે અંતિમ નિર્ણય નથી.</p><div id="testQuestions"></div><button class="btn primary" onclick="submitTest()" data-gu="મારું પરિણામ જુઓ" data-en="Show my result">મારું પરિણામ જુઓ</button><div id="testResult"></div></div></section>
+<section id="game" class="section"><div class="head"><h2 data-gu="Career Quest – કારકિર્દી ગેમ" data-en="Career Quest – Career Game">Career Quest – કારકિર્દી ગેમ</h2><span class="tag">+10 points / answer</span></div><div class="sectionbox"><div class="progress"><i id="gameBar"></i></div><h3 id="gameQuestion">તમે કઈ સમસ્યા ઉકેલવા પસંદ કરશો?</h3><div id="gameOptions"></div><div id="gameFeedback" class="result hide"></div><button class="btn primary" id="nextGame" onclick="nextGame()" disabled data-gu="આગળનો પ્રશ્ન" data-en="Next question">આગળનો પ્રશ્ન</button></div></section>
+<section id="learn" class="section"><div class="head"><h2 data-gu="શીખો અને ક્વિઝ" data-en="Learn & Quiz">શીખો અને ક્વિઝ</h2></div><div class="grid"><div class="card"><div class="emoji">📘</div><h3 data-gu="ધોરણ 10 પછીના વિકલ્પો" data-en="Options after Class 10">ધોરણ 10 પછીના વિકલ્પો</h3><p data-gu="ધોરણ 11-12, ડિપ્લોમા, ITI અને અન્ય માર્ગો વિશે જાણો." data-en="Learn about 11–12, diploma, ITI and other routes.">ધોરણ 11-12, ડિપ્લોમા, ITI અને અન્ય માર્ગો વિશે જાણો.</p><button class="btn primary" onclick="openLesson('10')" data-gu="પાઠ વાંચો" data-en="Read lesson">પાઠ વાંચો</button></div><div class="card"><div class="emoji">📗</div><h3 data-gu="ધોરણ 12 પછીના વિકલ્પો" data-en="Options after Class 12">ધોરણ 12 પછીના વિકલ્પો</h3><p data-gu="ડિગ્રી, પ્રોફેશનલ કોર્સ અને પ્રવેશ પરીક્ષાઓ." data-en="Degrees, professional courses and entrance exams.">ડિગ્રી, પ્રોફેશનલ કોર્સ અને પ્રવેશ પરીક્ષાઓ.</p><button class="btn primary" onclick="openLesson('12')" data-gu="પાઠ વાંચો" data-en="Read lesson">પાઠ વાંચો</button></div><div class="card"><div class="emoji">📝</div><h3 data-gu="ઝડપી જ્ઞાન ક્વિઝ" data-en="Quick knowledge quiz">ઝડપી જ્ઞાન ક્વિઝ</h3><p data-gu="કારકિર્દી અને અભ્યાસ અંગેના પ્રશ્નો." data-en="Questions about careers and study pathways.">કારકિર્દી અને અભ્યાસ અંગેના પ્રશ્નો.</p><button class="btn primary" onclick="startQuiz()" data-gu="ક્વિઝ શરૂ કરો" data-en="Start quiz">ક્વિઝ શરૂ કરો</button></div></div><div id="lessonArea"></div></section>
+<section id="ai" class="section"><div class="head"><h2 data-gu="તમારો AI કારકિર્દી માર્ગદર્શક" data-en="Your AI Career Guide">તમારો AI કારકિર્દી માર્ગદર્શક</h2><span class="tag" data-gu="ડેમો સહાયક" data-en="Demo assistant">ડેમો સહાયક</span></div><div class="sectionbox"><p class="muted" data-gu="હાલનું સંસ્કરણ સામાન્ય માર્ગદર્શન માટે તૈયાર કરાયેલ ડેમો છે. વ્યક્તિગત AI જવાબો માટે પછી સુરક્ષિત AI API/backend જોડવું પડશે." data-en="This version is a demo helper with prepared guidance. A secure AI API/backend is needed later for live personalized AI answers.">હાલનું સંસ્કરણ સામાન્ય માર્ગદર્શન માટે તૈયાર કરાયેલ ડેમો છે. વ્યક્તિગત AI જવાબો માટે પછી સુરક્ષિત AI API/backend જોડવું પડશે.</p><div class="chat" id="chat"><div class="bubble" data-gu="નમસ્તે! હું Career Udaan માર્ગદર્શક છું. ધોરણ 10 કે 12 પછીના અભ્યાસ વિશે પૂછો." data-en="Hello! I’m your Career Udaan guide. Ask me about study options after Class 10 or 12.">નમસ્તે! હું Career Udaan માર્ગદર્શક છું. ધોરણ 10 કે 12 પછીના અભ્યાસ વિશે પૂછો.</div></div><div class="row"><input class="field" id="chatInput" placeholder="તમારો પ્રશ્ન લખો / Type your question"><button class="btn primary" onclick="askBot()" data-gu="મોકલો" data-en="Send">મોકલો</button></div><div class="muted" style="margin-top:8px" data-gu="ઉદાહરણ: ધોરણ 10 પછી ડિપ્લોમા કેવી રીતે કરવો?" data-en="Example: How can I study a diploma after Class 10?">ઉદાહરણ: ધોરણ 10 પછી ડિપ્લોમા કેવી રીતે કરવો?</div></div></section>
+<section id="posters" class="section"><div class="head"><h2 data-gu="Career Poster Gallery" data-en="Career Poster Gallery">Career Poster Gallery</h2><span class="muted" data-gu="શેર કરવા યોગ્ય ડિઝાઇન" data-en="Shareable designs">શેર કરવા યોગ્ય ડિઝાઇન</span></div><div class="grid"><div class="poster"><div>🔬 SCIENCE • MEDICAL • ENGINEERING</div><h3>વિજ્ઞાનથી શોધો<br>ભવિષ્યના રસ્તા!</h3><div>ASK • EXPLORE • CREATE</div><button class="btn" onclick="downloadPoster(0)">⬇ Poster સાચવો</button></div><div class="poster"><div>💼 COMMERCE • BUSINESS • FINANCE</div><h3>વિચારને આપો<br>વ્યવસાયની ઉડાન!</h3><div>PLAN • LEAD • GROW</div><button class="btn" onclick="downloadPoster(1)">⬇ Poster સાચવો</button></div><div class="poster"><div>🎨 ARTS • DESIGN • SOCIAL SCIENCE</div><h3>તમારી સર્જનાત્મકતા<br>તમારી ઓળખ!</h3><div>IMAGINE • EXPRESS • INSPIRE</div><button class="btn" onclick="downloadPoster(2)">⬇ Poster સાચવો</button></div></div></section>
+<section id="progress" class="section"><div class="head"><h2 data-gu="મારી પ્રગતિ" data-en="My Progress">મારી પ્રગતિ</h2></div><div class="two"><div class="sectionbox"><h3 data-gu="તમારી પ્રવૃત્તિ" data-en="Your activity">તમારી પ્રવૃત્તિ</h3><p><span data-gu="પૂર્ણ કરેલી ક્વિઝ" data-en="Quizzes completed">પૂર્ણ કરેલી ક્વિઝ</span>: <b id="pQuiz">0</b></p><p><span data-gu="મેળવેલા પોઇન્ટ્સ" data-en="Points earned">મેળવેલા પોઇન્ટ્સ</span>: <b id="pPoints">0</b></p><p><span data-gu="સેવ કરેલી કારકિર્દી" data-en="Saved careers">સેવ કરેલી કારકિર્દી</span>: <b id="pSaved">0</b></p><div class="progress"><i id="progressBar"></i></div><p class="muted" data-gu="તમારી કારકિર્દી શોધવાની સફર ચાલુ રાખો!" data-en="Keep exploring your future!">તમારી કારકિર્દી શોધવાની સફર ચાલુ રાખો!</p></div><div class="sectionbox"><h3 data-gu="મહત્વપૂર્ણ નોંધ" data-en="Important note">મહત્વપૂર્ણ નોંધ</h3><p data-gu="આ ટેસ્ટ અને સૂચનો માત્ર માર્ગદર્શન માટે છે. વિષય પસંદ કરતા પહેલાં માતા-પિતા, શિક્ષક અથવા માન્ય કારકિર્દી સલાહકાર સાથે ચર્ચા કરો. પ્રવેશની શરતો અને ફી દર વર્ષે બદલાઈ શકે છે; સત્તાવાર વેબસાઇટ તપાસો." data-en="Tests and suggestions are for guidance only. Discuss subject choices with parents, teachers or a qualified counsellor. Admission rules and fees can change; verify them on official websites.">આ ટેસ્ટ અને સૂચનો માત્ર માર્ગદર્શન માટે છે. વિષય પસંદ કરતા પહેલાં માતા-પિતા, શિક્ષક અથવા માન્ય કારકિર્દી સલાહકાર સાથે ચર્ચા કરો. પ્રવેશની શરતો અને ફી દર વર્ષે બદલાઈ શકે છે; સત્તાવાર વેબસાઇટ તપાસો.</p></div></div></section>
+
+
+<section id="careerCounselling" class="section">
+  <div class="card">
+    <h2>🧭 Career Counselling – તમારી રુચિ અને લક્ષ્ય ઓળખો</h2>
+    <p>આ પ્રવૃત્તિ PDF માં આપેલા છ રસના પ્રકારો, SMART Goals, પડકારો અને કૌશલ્ય વિકાસના વિચારો પર આધારિત છે. જવાબો તમારી પસંદ સમજવામાં મદદ કરશે; આ અંતિમ કારકિર્દી નિર્ણય નથી.</p>
+    <div class="grid">
+      <div><h3>1. તમારી રુચિ ઓળખો</h3><p>દરેક પ્રશ્નમાં તમને સૌથી વધુ ગમતો વિકલ્પ પસંદ કરો.</p></div>
+      <div id="ccQuiz"></div>
+      <button class="btn primary" type="button" onclick="ccShowResult()">મારું રુચિ પરિણામ જુઓ</button>
+      <div id="ccResult" class="result" style="display:none" aria-live="polite"></div>
+    </div>
+  </div>
+  <div class="card">
+    <h3>2. ધોરણ 10 પછીનો અભ્યાસ માર્ગ પસંદ કરો</h3>
+    <p>તમારી પસંદગી વિચારીને કરો. આ વિકલ્પો માર્ગદર્શન માટે છે.</p>
+    <label for="ccStream">મને કયો અભ્યાસ માર્ગ વધુ ગમે છે?</label>
+    <select id="ccStream">
+      <option value="">પસંદ કરો</option>
+      <option>Science</option><option>Commerce</option><option>Arts / Humanities</option>
+      <option>Diploma</option><option>Vocational Course / ITI</option>
+    </select>
+  </div>
+  <div class="card">
+    <h3>3. મારું SMART Goal</h3>
+    <p>લક્ષ્ય એવું હોવું જોઈએ જે સ્પષ્ટ, માપી શકાય તેવું, પ્રાપ્ત કરી શકાય તેવું, સંબંધિત અને સમયમર્યાદાવાળું હોય.</p>
+    <label for="ccGoal">મારું લક્ષ્ય (પસંદ કરો)</label>
+    <select id="ccGoal">
+      <option value="">પસંદ કરો</option>
+      <option>દરરોજ 2 કલાક અભ્યાસ કરવો</option>
+      <option>દર અઠવાડિયે એક પ્રેક્ટિસ ટેસ્ટ આપવો</option>
+      <option>મને ગમતા ક્ષેત્ર વિશે દર અઠવાડિયે માહિતી મેળવવી</option>
+      <option>એક મહિનામાં જરૂરી કૌશલ્યનો પ્રારંભિક અભ્યાસ પૂર્ણ કરવો</option>
+    </select>
+    <label for="ccDeadline">સમયમર્યાદા</label>
+    <select id="ccDeadline"><option value="">પસંદ કરો</option><option>7 દિવસ</option><option>30 દિવસ</option><option>3 મહિના</option><option>6 મહિના</option></select>
+  </div>
+  <div class="card">
+    <h3>4. મને કયા પડકારોનો સામનો કરવો પડે છે?</h3>
+    <p>એકથી વધુ પસંદ કરી શકો છો.</p>
+    <div class="cc-options">
+      <label><input type="checkbox" name="ccChallenge" value="આત્મવિશ્વાસનો અભાવ"> આત્મવિશ્વાસનો અભાવ</label>
+      <label><input type="checkbox" name="ccChallenge" value="નિષ્ફળતાનો ડર"> નિષ્ફળતાનો ડર</label>
+      <label><input type="checkbox" name="ccChallenge" value="લક્ષ્ય અંગે સ્પષ્ટતા નથી"> લક્ષ્ય અંગે સ્પષ્ટતા નથી</label>
+      <label><input type="checkbox" name="ccChallenge" value="નકારાત્મક સ્વ-વિચાર"> નકારાત્મક સ્વ-વિચાર</label>
+      <label><input type="checkbox" name="ccChallenge" value="સમયનું યોગ્ય આયોજન નથી"> સમયનું યોગ્ય આયોજન નથી</label>
+      <label><input type="checkbox" name="ccChallenge" value="વધુ વિક્ષેપો"> વધુ વિક્ષેપો</label>
+      <label><input type="checkbox" name="ccChallenge" value="આર્થિક મુશ્કેલી"> આર્થિક મુશ્કેલી</label>
+    </div>
+  </div>
+  <div class="card">
+    <h3>5. કૌશલ્ય વિકાસ માટે મારી પસંદગી</h3>
+    <div class="cc-options">
+      <label><input type="checkbox" name="ccSkill" value="સકારાત્મક વિચારધારા"> સકારાત્મક વિચારધારા</label>
+      <label><input type="checkbox" name="ccSkill" value="સમય વ્યવસ્થાપન"> સમય વ્યવસ્થાપન</label>
+      <label><input type="checkbox" name="ccSkill" value="શૈક્ષણિક મુશ્કેલી ઓળખવી"> શૈક્ષણિક મુશ્કેલી ઓળખવી</label>
+      <label><input type="checkbox" name="ccSkill" value="સહાયક નેટવર્ક બનાવવું"> શિક્ષક અને પરિવારનો સહયોગ મેળવવો</label>
+      <label><input type="checkbox" name="ccSkill" value="પ્રયત્ન ચાલુ રાખવો"> પ્રયત્ન ચાલુ રાખવો</label>
+    </div>
+    <button class="btn primary" type="button" onclick="ccBuildPlan()">મારો એક્શન પ્લાન બનાવો</button>
+    <div id="ccPlan" class="result" style="display:none" aria-live="polite"></div>
+  </div>
+</section>
+<section id="school" class="section">
+<div class="head"><h2 data-gu="શાળા Career Dashboard" data-en="School Career Dashboard">શાળા Career Dashboard</h2><span class="tag" data-gu="સ્થાનિક ડેમો" data-en="Local demo">સ્થાનિક ડેમો</span></div>
+<div class="sectionbox">
+<p data-gu="શિક્ષકો અને કારકિર્દી માર્ગદર્શકો માટે. અહીં ઉમેરેલી માહિતી આ બ્રાઉઝરમાં જ રહે છે; કોઈ સર્વર પર મોકલાતી નથી." data-en="For teachers and career coordinators. Entries stay in this browser and are not sent to a server.">શિક્ષકો અને કારકિર્દી માર્ગદર્શકો માટે. અહીં ઉમેરેલી માહિતી આ બ્રાઉઝરમાં જ રહે છે; કોઈ સર્વર પર મોકલાતી નથી.</p>
+<div class="two">
+<div><label class="muted" for="schoolName">શાળાનું નામ / School name</label><input class="field" id="schoolName" placeholder="શાળાનું નામ લખો"></div>
+<div><label class="muted" for="schoolTaluka">તાલુકો / Taluka</label><input class="field" id="schoolTaluka" placeholder="તાલુકો"></div>
+</div>
+<div class="two" style="margin-top:10px">
+<div><label class="muted" for="studentName">વિદ્યાર્થીનું નામ / Student name</label><input class="field" id="studentName" placeholder="વિદ્યાર્થીનું નામ"></div>
+<div><label class="muted" for="studentClass">ધોરણ / Class</label><select class="field" id="studentClass"><option>8</option><option>9</option><option selected>10</option><option>11 Science</option><option>11 Commerce</option><option>11 Arts</option><option>12 Science</option><option>12 Commerce</option><option>12 Arts</option></select></div>
+</div>
+<div class="two" style="margin-top:10px">
+<div><label class="muted" for="studentInterest">મુખ્ય રુચિ / Main interest</label><select class="field" id="studentInterest"><option>Science</option><option>Commerce</option><option>Arts</option><option>Technology</option><option>Vocational</option><option>Other</option></select></div>
+<div><label class="muted" for="studentNote">નોંધ / Teacher note</label><input class="field" id="studentNote" placeholder="વૈકલ્પિક નોંધ"></div>
+</div>
+<button class="btn primary" style="margin-top:12px" onclick="addSchoolStudent()">વિદ્યાર્થી ઉમેરો / Add student</button>
+</div>
+<div class="stats">
+<div class="stat"><strong id="schoolTotal">0</strong><span>કુલ વિદ્યાર્થી / Students</span></div>
+<div class="stat"><strong id="school10">0</strong><span>ધોરણ 10</span></div>
+<div class="stat"><strong id="school11">0</strong><span>ધોરણ 11</span></div>
+<div class="stat"><strong id="school12">0</strong><span>ધોરણ 12</span></div>
+</div>
+<div class="sectionbox">
+<div class="head"><h3>વિદ્યાર્થી યાદી / Student list</h3><button class="btn" onclick="exportSchoolCSV()">⬇ CSV Export</button></div>
+<div style="overflow:auto"><table style="width:100%;border-collapse:collapse;min-width:540px"><thead><tr><th style="text-align:left;padding:9px;border-bottom:1px solid var(--line)">નામ / Name</th><th style="text-align:left;padding:9px;border-bottom:1px solid var(--line)">ધોરણ / Class</th><th style="text-align:left;padding:9px;border-bottom:1px solid var(--line)">રુચિ / Interest</th><th style="text-align:left;padding:9px;border-bottom:1px solid var(--line)">નોંધ / Note</th><th></th></tr></thead><tbody id="schoolRows"></tbody></table></div>
+<p class="muted" id="schoolEmpty">હજુ કોઈ વિદ્યાર્થી ઉમેર્યો નથી.</p>
+</div>
+<div class="result"><b>ગોપનીયતા નોંધ:</b> આ વર્ઝનમાં શાળા ડેશબોર્ડ માત્ર આ જ બ્રાઉઝરમાં કામ કરે છે. વાસ્તવિક શાળા ઉપયોગ માટે સુરક્ષિત શિક્ષક લોગિન, ડેટાબેઝ, ભૂમિકા આધારિત પરવાનગી, માતા-પિતાની સંમતિ અને બેકઅપ ઉમેરવા પડશે. વિદ્યાર્થીઓની સંવેદનશીલ માહિતી અહીં દાખલ ન કરો.</div>
+</section>
+
+
+<section id="account" class="section">
+  <div class="head"><h2 data-gu="સુરક્ષિત Login અને Central Dashboard" data-en="Secure Login & Central Dashboard">સુરક્ષિત Login અને Central Dashboard</h2><span class="tag">V3</span></div>
+  <div class="sectionbox" id="connectionNotice">
+    <h3 data-gu="Cloud Database જોડો" data-en="Connect the cloud database">Cloud Database જોડો</h3>
+    <p>આ V3 માં Supabase Login અને Database માટે તૈયાર કનેક્શન છે. પહેલાં SETUP_GUJARATI.md મુજબ Project URL અને Anon Key ઉમેરો.</p>
+    <div class="result"><b>Connection status:</b> <span id="cloudStatus">Not configured</span></div>
+  </div>
+  <div class="grid" style="margin-top:14px">
+    <div class="sectionbox">
+      <h3>Login કરો / Sign in</h3>
+      <label class="muted" for="authEmail">Email</label><input class="field" id="authEmail" type="email" autocomplete="email" placeholder="name@example.com">
+      <label class="muted" for="authPassword">Password</label><input class="field" id="authPassword" type="password" autocomplete="current-password" placeholder="Password">
+      <button class="btn primary" style="margin-top:12px;width:100%" onclick="v3SignIn()">Login</button>
+    </div>
+    <div class="sectionbox">
+      <h3>નવું Account બનાવો / Sign up</h3>
+      <label class="muted" for="signupName">નામ / Full name</label><input class="field" id="signupName" autocomplete="name" placeholder="તમારું નામ">
+      <label class="muted" for="signupEmail">Email</label><input class="field" id="signupEmail" type="email" autocomplete="email" placeholder="name@example.com">
+      <label class="muted" for="signupPassword">Password (ઓછામાં ઓછા 8 અક્ષર)</label><input class="field" id="signupPassword" type="password" autocomplete="new-password" placeholder="Password">
+      <label class="muted" for="signupRole">Account પ્રકાર / Account type</label>
+      <select class="field" id="signupRole"><option value="student">Student / વિદ્યાર્થી</option><option value="teacher">Teacher / શિક્ષક</option></select>
+      <label class="muted" for="signupSchool">School / શાળા</label><select class="field" id="signupSchool"><option value="">શાળાઓ લોડ થઈ રહી છે...</option></select>
+      <button class="btn primary" style="margin-top:12px;width:100%" onclick="v3SignUp()">Create Account</button>
+      <p class="muted">Admin account self-signup થી બનતું નથી. પ્રથમ Admin ને SQL setup માંથી મંજૂરી આપવી પડશે.</p>
+    </div>
+  </div>
+  <div class="dashboard-shell">
+    <div class="dashboard-top"><div><div class="eyebrow">CAREER UDAAN • CENTRAL PORTAL</div><h2 id="v3Welcome">તમારું Dashboard</h2><p id="v3Role">Login કર્યા પછી તમારી ભૂમિકા પ્રમાણે માહિતી દેખાશે.</p></div><div class="dash-action"><span class="dashboard-role">SECURE ACCESS</span><button class="btn" onclick="v3SignOut()">↪ Logout</button></div></div>
+    <div id="v3Dashboard"><div class="dash-empty">🔐<br>હજુ Login નથી. Login કર્યા પછી તમારું Dashboard અહીં દેખાશે.</div></div>
+    <div id="v3Message" class="result" aria-live="polite">Supabase setup પૂર્ણ થયા પછી Login શરૂ થશે.</div>
+  </div>
+</section>
+
+<footer class="foot">Career Udaan • Learn • Explore • Choose • Grow<br>આ વેબ એપ માર્ગદર્શન માટે છે; કોઈ કારકિર્દી પરિણામની ખાતરી આપતી નથી.</footer>
+</main>
+<div class="modal" id="modal"><div class="modalbox"><button class="close" onclick="closeModal()">✕</button><div id="modalContent"></div></div></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+const careers=[
+{n:"ડૉક્ટર / Doctor",cat:"Science",e:"🩺",d:"માનવ આરોગ્યનું નિદાન અને સારવાર.",path:"ધોરણ 11-12 PCB → NEET-UG → MBBS → ઇન્ટર્નશિપ. વિકલ્પ: BDS, BAMS, BHMS અને અન્ય માન્ય આરોગ્ય કોર્સ.",skills:"Biology, સહાનુભૂતિ, નિર્ણયશક્તિ",exam:"NEET-UG (MBBS/BDS વગેરે માટે લાગુ નિયમો મુજબ)",pay:"આવક ક્ષેત્ર, અનુભવ અને સંસ્થા પ્રમાણે બદલાય છે."},
+{n:"ઇજનેર / Engineer",cat:"Science",e:"⚙️",d:"મશીન, ઇમારત, સોફ્ટવેર અને ટેક્નોલોજીનું નિર્માણ.",path:"ધોરણ 11-12 PCM → JEE/રાજ્ય પ્રવેશ પ્રક્રિયા → BE/BTech. ધોરણ 10 પછી Diploma માર્ગ પણ છે.",skills:"ગણિત, સમસ્યા ઉકેલવી, ડિઝાઇન",exam:"JEE Main/Advanced અથવા સંબંધિત રાજ્ય/સંસ્થા પ્રવેશ",pay:"શાખા, કુશળતા અને અનુભવ પ્રમાણે."},
+{n:"ફાર્માસિસ્ટ / Pharmacist",cat:"Science",e:"💊",d:"દવાઓની સલામત તૈયારી, વિતરણ અને માહિતી.",path:"ધોરણ 12 Science પછી D.Pharm અથવા B.Pharm; પ્રવેશની પાત્રતા તપાસો.",skills:"Chemistry, ચોકસાઈ, સંવાદ",exam:"સંસ્થા/રાજ્યની લાગુ પ્રવેશ પ્રક્રિયા",pay:"નોકરી અને અનુભવ પ્રમાણે."},
+{n:"નર્સ / Nurse",cat:"Science",e:"🧑‍⚕️",d:"દર્દીઓની સંભાળ અને આરોગ્યસેવા.",path:"ધોરણ 12 પછી માન્ય ANM/GNM/BSc Nursing માર્ગ; પાત્રતા સંસ્થા મુજબ.",skills:"કાળજી, ધીરજ, ટીમવર્ક",exam:"સંસ્થા/રાજ્ય મુજબ",pay:"સંસ્થા અને અનુભવ પ્રમાણે."},
+{n:"વૈજ્ઞાનિક / Researcher",cat:"Science",e:"🔬",d:"પ્રયોગો અને સંશોધનથી નવી જાણકારી શોધવી.",path:"Science → સંબંધિત BSc → MSc/PhD અથવા સંશોધન માર્ગ.",skills:"જિજ્ઞાસા, વિશ્લેષણ, પ્રયોગ",exam:"કોર્સ અને સંસ્થા પ્રમાણે",pay:"વિષય અને સંસ્થા પ્રમાણે."},
+{n:"ચાર્ટર્ડ એકાઉન્ટન્ટ / CA",cat:"Commerce",e:"📊",d:"હિસાબ, ઓડિટ, કર અને નાણાકીય સલાહ.",path:"ધોરણ 10 પછી CA Foundation માટે નોંધણીની વર્તમાન ICAI શરતો તપાસો; ધોરણ 12 પછી પરીક્ષા માર્ગ.",skills:"ગણિતીય સમજ, હિસાબ, શિસ્ત",exam:"ICAI CA Foundation/Intermediate/Final",pay:"અનુભવ, ક્ષેત્ર અને કુશળતા પ્રમાણે."},
+{n:"કંપની સેક્રેટરી / CS",cat:"Commerce",e:"⚖️",d:"કંપની કાયદા, ગવર્નન્સ અને અનુપાલન.",path:"ICSI ના CSEET/પ્રવેશ અને પ્રોગ્રામના હાલના નિયમો મુજબ આગળ વધો.",skills:"કાયદાની સમજ, સંવાદ, વાંચન",exam:"ICSI ની લાગુ પ્રવેશ/પરીક્ષા",pay:"સંસ્થા અને અનુભવ પ્રમાણે."},
+{n:"બેંકિંગ / Banking",cat:"Commerce",e:"🏦",d:"બેંકિંગ, ગ્રાહક સેવા, લોન અને નાણાં વ્યવસ્થાપન.",path:"ધોરણ 12 પછી કેટલીક પ્રવેશ સ્તરની તકો; ઘણી અધિકારી પરીક્ષાઓ માટે સ્નાતક જરૂરી.",skills:"ગણિત, સંવાદ, વિશ્વસનીયતા",exam:"IBPS/SBI/RBI વગેરેની પાત્રતા અલગ",pay:"પદ અને સંસ્થા પ્રમાણે."},
+{n:"ઉદ્યોગસાહસિક / Entrepreneur",cat:"Commerce",e:"🚀",d:"નવો વ્યવસાય શરૂ કરવો અને વિકસાવવો.",path:"કોઈ એક ફરજિયાત ડિગ્રી નથી; વ્યવસાય, નાણાં, માર્કેટિંગ અને કૌશલ્ય શીખો.",skills:"નેતૃત્વ, સર્જનાત્મકતા, જોખમ સમજ",exam:"ફરજિયાત નથી",pay:"વ્યવસાયના પરિણામ પ્રમાણે; આવક નિશ્ચિત નથી."},
+{n:"અર્થશાસ્ત્રી / Economist",cat:"Commerce",e:"📈",d:"બજાર, નીતિ અને અર્થતંત્રનું વિશ્લેષણ.",path:"ધોરણ 12 પછી BA/BSc Economics → ઉચ્ચ અભ્યાસ/સંશોધન.",skills:"ગણિત, ડેટા, વિશ્લેષણ",exam:"સંસ્થા મુજબ",pay:"ક્ષેત્ર અને લાયકાત પ્રમાણે."},
+{n:"વકીલ / Lawyer",cat:"Arts",e:"⚖️",d:"કાયદાકીય સલાહ, દલીલ અને ન્યાયપ્રક્રિયા.",path:"ધોરણ 12 પછી 5 વર્ષનો integrated law course અથવા સ્નાતક પછી 3 વર્ષનો LLB.",skills:"વાંચન, તર્ક, ભાષા",exam:"CLAT અથવા યુનિવર્સિટી પ્રવેશ; નિયમો તપાસો",pay:"અનુભવ અને પ્રેક્ટિસ પ્રમાણે."},
+{n:"સિવિલ સર્વન્ટ / Civil Services",cat:"Arts",e:"🏛️",d:"જાહેર વહીવટ અને સરકારી નીતિ અમલીકરણ.",path:"કોઈપણ માન્ય સ્નાતક ડિગ્રી પછી UPSC CSE; અન્ય રાજ્ય પરીક્ષાઓના નિયમો અલગ.",skills:"સામાન્ય જ્ઞાન, વિશ્લેષણ, નેતૃત્વ",exam:"UPSC CSE / GPSC વગેરે",pay:"સરકારી પગારધોરણ મુજબ."},
+{n:"શિક્ષક / Teacher",cat:"Arts",e:"👩‍🏫",d:"વિદ્યાર્થીઓને શીખવવું અને વિકાસમાં મદદ કરવી.",path:"ધોરણ 12 પછી સંબંધિત શિક્ષક તાલીમ/ડિગ્રી; શાળા સ્તર મુજબ B.Ed/D.El.Ed અને TET/TAT નિયમો.",skills:"વિષયજ્ઞાન, સમજાવવું, ધીરજ",exam:"TET/TAT અથવા લાગુ ભરતી પરીક્ષા",pay:"સંસ્થા અને સરકારી ધોરણ પ્રમાણે."},
+{n:"મનોવિજ્ઞાની / Psychologist",cat:"Arts",e:"🧠",d:"માનવીના વર્તન અને માનસિક પ્રક્રિયાનો અભ્યાસ.",path:"ધોરણ 12 પછી BA/BSc Psychology → ઉચ્ચ અભ્યાસ; ક્લિનિકલ પ્રેક્ટિસ માટે લાગુ માન્યતા/નિયમો તપાસો.",skills:"સાંભળવું, સંશોધન, સહાનુભૂતિ",exam:"સંસ્થા પ્રમાણે",pay:"લાયકાત અને કાર્યક્ષેત્ર પ્રમાણે."},
+{n:"પત્રકાર / Journalist",cat:"Arts",e:"🎤",d:"સમાચાર, વાર્તા અને માહિતીનું સંશોધન અને પ્રસ્તુતિ.",path:"ધોરણ 12 પછી Journalism/Mass Communication ડિગ્રી અથવા ડિપ્લોમા.",skills:"લેખન, તપાસ, સંવાદ",exam:"સંસ્થા પ્રમાણે",pay:"મીડિયા અને અનુભવ પ્રમાણે."},
+{n:"ગ્રાફિક ડિઝાઇનર / Graphic Designer",cat:"Arts",e:"🎨",d:"ડિજિટલ અને પ્રિન્ટ માટે દૃશ્ય સંદેશ બનાવવો.",path:"ધોરણ 10/12 પછી ડિઝાઇન ડિપ્લોમા/ડિગ્રી અથવા પોર્ટફોલિયો આધારિત તાલીમ.",skills:"રંગ, લેઆઉટ, સર્જનાત્મકતા",exam:"સંસ્થા પ્રમાણે",pay:"કૌશલ્ય અને પ્રોજેક્ટ પ્રમાણે."},
+{n:"ડિપ્લોમા ઇજનેરી / Diploma",cat:"Vocational",e:"🛠️",d:"ટેક્નિકલ ક્ષેત્રમાં પ્રાયોગિક અભ્યાસ.",path:"ધોરણ 10 પછી માન્ય પોલિટેકનિકમાં ડિપ્લોમા; પ્રવેશ અને શાખા નિયમો તપાસો.",skills:"ગણિત, પ્રાયોગિક કાર્ય, ટેક્નિકલ સમજ",exam:"ગુજરાતની લાગુ ડિપ્લોમા પ્રવેશ પ્રક્રિયા",pay:"શાખા અને કુશળતા પ્રમાણે."},
+{n:"ITI ટેક્નિશિયન / ITI",cat:"Vocational",e:"🔧",d:"ઇલેક્ટ્રિકલ, ફિટર, વેલ્ડિંગ અને અન્ય વ્યવસાયિક કૌશલ્ય.",path:"ધોરણ 10 પછી માન્ય ITI ટ્રેડ પસંદ કરો; સમયગાળો ટ્રેડ પ્રમાણે.",skills:"હાથકામ, સલામતી, ટેક્નિકલ સમજ",exam:"સંસ્થા/રાજ્ય પ્રવેશ નિયમો",pay:"ટ્રેડ અને અનુભવ પ્રમાણે."},
+{n:"ઇલેક્ટ્રિશિયન / Electrician",cat:"Vocational",e:"⚡",d:"વાયરિંગ, ઇલેક્ટ્રિકલ સિસ્ટમની સ્થાપના અને જાળવણી.",path:"ITI Electrician અથવા માન્ય તાલીમ; સલામતી અને લાઇસન્સના સ્થાનિક નિયમોનું પાલન.",skills:"સલામતી, સર્કિટ સમજ, ચોકસાઈ",exam:"ITI પ્રવેશ/ટ્રેડ મૂલ્યાંકન",pay:"કૌશલ્ય અને કામના પ્રકાર પ્રમાણે."},
+{n:"કમ્પ્યુટર પ્રોગ્રામર / Programmer",cat:"Technology",e:"💻",d:"સોફ્ટવેર અને એપ્લિકેશન માટે કોડ લખવો.",path:"ધોરણ 12 પછી BCA/BSc CS/BE વગેરે; સ્વઅભ્યાસ અને પ્રોજેક્ટ પણ મહત્વના.",skills:"લોજિક, કોડિંગ, સમસ્યા ઉકેલવી",exam:"કોર્સ પ્રમાણે",pay:"કૌશલ્ય અને અનુભવ પ્રમાણે."},
+{n:"AI અને ડેટા / AI & Data",cat:"Technology",e:"🤖",d:"ડેટાથી સમજ મેળવવી અને બુદ્ધિશાળી સિસ્ટમ બનાવવી.",path:"ગણિત/કમ્પ્યુટર આધાર મજબૂત કરો; BTech/BSc/BCA અથવા સંબંધિત અભ્યાસ અને પ્રોજેક્ટ.",skills:"ગણિત, પ્રોગ્રામિંગ, વિશ્લેષણ",exam:"કોર્સ પ્રમાણે",pay:"કુશળતા અને ઉદ્યોગ પ્રમાણે."},
+{n:"સાયબર સુરક્ષા / Cybersecurity",cat:"Technology",e:"🛡️",d:"કમ્પ્યુટર સિસ્ટમ અને માહિતીનું રક્ષણ.",path:"કમ્પ્યુટર/IT અભ્યાસ, નેટવર્કિંગ અને સુરક્ષા પ્રમાણપત્રો; કાયદેસર પ્રેક્ટિસ.",skills:"નેટવર્ક, વિશ્લેષણ, નૈતિકતા",exam:"કોર્સ/પ્રમાણપત્ર પ્રમાણે",pay:"કુશળતા અને અનુભવ પ્રમાણે."},
+{n:"એનિમેશન / Animator",cat:"Technology",e:"🎬",d:"2D/3D દૃશ્ય, ગેમ અને ફિલ્મ માટે એનિમેશન.",path:"ધોરણ 10/12 પછી એનિમેશન/મલ્ટીમીડિયા કોર્સ અને પોર્ટફોલિયો.",skills:"ડ્રોઇંગ, વાર્તા, ડિજિટલ ટૂલ્સ",exam:"સંસ્થા પ્રમાણે",pay:"પોર્ટફોલિયો અને પ્રોજેક્ટ પ્રમાણે."},
+{n:"કૃષિ નિષ્ણાત / Agriculture",cat:"Other",e:"🌱",d:"ખેતી, પાક, માટી અને કૃષિ ટેક્નોલોજી.",path:"ધોરણ 12 પછી BSc Agriculture અથવા સંબંધિત ડિપ્લોમા; પાત્રતા તપાસો.",skills:"વિજ્ઞાન, પ્રકૃતિ, વ્યવસ્થાપન",exam:"રાજ્ય/યુનિવર્સિટી પ્રવેશ",pay:"નોકરી/વ્યવસાય પ્રમાણે."},
+{n:"રક્ષા દળ / Defence",cat:"Other",e:"🪖",d:"દેશની સુરક્ષા અને સેવા.",path:"ધોરણ 10/12 પછી અલગ પ્રવેશ માર્ગ; NDA માટે ધોરણ 12ની શરતો સહિત સત્તાવાર નિયમો તપાસો.",skills:"શારીરિક તંદુરસ્તી, શિસ્ત, ટીમવર્ક",exam:"NDA અને અન્ય ભરતી પરીક્ષાઓ",pay:"સેવા અને પદના ધોરણ પ્રમાણે."}
+];
+let lang="gu",theme=localStorage.getItem("cu_theme")||"light",saved=JSON.parse(localStorage.getItem("cu_saved")||"[]"),stats=JSON.parse(localStorage.getItem("cu_stats")||'{"points":0,"quizzes":0}');
+const $=id=>document.getElementById(id), t=(gu,en)=>lang==="gu"?gu:en;
+document.documentElement.dataset.theme=theme;
+function save(){localStorage.setItem("cu_saved",JSON.stringify(saved));localStorage.setItem("cu_stats",JSON.stringify(stats));renderStats()}
+function renderStats(){$("quizDone").textContent=stats.quizzes;$("points").textContent=stats.points;$("savedCount").textContent=saved.length;$("pQuiz").textContent=stats.quizzes;$("pPoints").textContent=stats.points;$("pSaved").textContent=saved.length;$("progressBar").style.width=Math.min(100,stats.quizzes*15+saved.length*4)+"%"}
+function showTab(id){document.querySelectorAll(".section").forEach(x=>x.classList.toggle("active",x.id===id));document.querySelectorAll(".nav button").forEach(x=>x.classList.toggle("active",x.dataset.tab===id));if(id==="progress")renderStats();window.scrollTo({top:0,behavior:"smooth"})}
+document.querySelectorAll(".nav button").forEach(b=>b.onclick=()=>showTab(b.dataset.tab));
+function applyLang(){document.documentElement.lang=lang;$("langBtn").textContent=lang==="gu"?"ગુજરાતી":"English";$("heroEyebrow").textContent=lang==="gu"?"તમારું ભવિષ્ય અહીંથી શરૂ થાય છે":"YOUR FUTURE STARTS HERE";$("heroTitle").innerHTML=lang==="gu"?"તમારી રુચિ શોધો,<br>તમારી કારકિર્દી ઘડો!":"Discover your interests,<br>shape your future!";$("heroText").textContent=t("ધોરણ 10 અને 12 પછીના અભ્યાસ, કોર્સ અને કારકિર્દીના રસ્તાઓ સરળ ભાષામાં જાણો. પ્રશ્નો ઉકેલો, ગેમ રમો અને આત્મવિશ્વાસથી આગળ વધો.","Explore study options and careers after Class 10 and 12. Answer questions, play and plan with confidence.");$("heroTest").textContent=t("🎯 Career Test શરૂ કરો","🎯 Start Career Test");$("heroExplore").textContent=t("કારકિર્દીઓ જુઓ","Explore careers");document.querySelectorAll("[data-gu]").forEach(el=>{if(el.closest(".career"))return;el.textContent=el.dataset[lang]||el.textContent});$("search").placeholder=t("કારકિર્દી શોધો","Search careers");$("chatInput").placeholder=t("તમારો પ્રશ્ન લખો","Type your question");renderCareers();renderFeatured();renderTest();renderGame();renderStats()}
+$("langBtn").onclick=()=>{lang=lang==="gu"?"en":"gu";applyLang()};
+$("themeBtn").onclick=()=>{theme=theme==="light"?"dark":"light";document.documentElement.dataset.theme=theme;localStorage.setItem("cu_theme",theme);$("themeBtn").textContent=theme==="light"?"🌙":"☀️"};
+function careerCard(c){let i=careers.indexOf(c);return `<article class="card career"><div class="emoji">${c.e}</div><span class="tag">${c.cat}</span><h3>${lang==="gu"?c.n:c.n.split(" / ").pop()}</h3><p>${c.d}</p><button class="more" onclick="details(${i})">${t("વિગતો જુઓ →","View details →")}</button> <button class="more" onclick="toggleSave(${i})">${saved.includes(i)?"★": "☆"} ${t("સેવ","Save")}</button></article>`}
+function renderCareers(){let q=($("search").value||"").toLowerCase(),f=$("stream").value;let list=careers.filter(c=>(f==="all"||c.cat===f)&&(c.n.toLowerCase().includes(q)||c.d.toLowerCase().includes(q)||c.cat.toLowerCase().includes(q)));$("careers").innerHTML=list.map(careerCard).join("")||`<p>${t("કોઈ પરિણામ મળ્યું નથી.","No results found.")}</p>`}
+function renderFeatured(){$("featured").innerHTML=careers.slice(0,6).map(careerCard).join("")}
+$("search").oninput=renderCareers;$("stream").onchange=renderCareers;
+function details(i){let c=careers[i];$("modalContent").innerHTML=`<div class="emoji">${c.e}</div><span class="tag">${c.cat}</span><h2>${c.n}</h2><p>${c.d}</p><h3>${t("અભ્યાસનો માર્ગ","Study pathway")}</h3><p>${c.path}</p><h3>${t("જરૂરી કૌશલ્યો","Useful skills")}</h3><p>${c.skills}</p><h3>${t("પ્રવેશ પરીક્ષા / પ્રક્રિયા","Entrance exam / process")}</h3><p>${c.exam}</p><h3>${t("આવક અંગે","About earnings")}</h3><p>${c.pay}</p><p class="muted">${t("નોંધ: પ્રવેશ, લાયકાત અને ફી માટે સત્તાવાર સંસ્થાની નવીનતમ માહિતી તપાસો.","Note: Verify current eligibility, admissions and fees with official institutions.")}</p><button class="btn primary" onclick="toggleSave(${i});closeModal()">${saved.includes(i)?t("સેવમાંથી દૂર કરો","Remove saved"):t("મારી યાદીમાં સેવ કરો","Save to my list")}</button>`;$("modal").classList.add("show")}
+function closeModal(){$("modal").classList.remove("show")}
+function toggleSave(i){saved=saved.includes(i)?saved.filter(x=>x!==i):[...saved,i];save();renderCareers();renderFeatured()}
+const testQs=[
+["તમને કયું કામ વધુ ગમે છે?",["પ્રયોગ અને વિજ્ઞાન","હિસાબ અને વ્યવસાય","લોકો સાથે કામ અને સમાજ","ડિઝાઇન અને સર્જન","મશીન/કમ્પ્યુટર સાથે કામ"],["Science","Commerce","Arts","Arts","Technology"]],
+["શાળામાં કયો વિષય ગમે છે?",["વિજ્ઞાન અને ગણિત","હિસાબ/અર્થશાસ્ત્ર","ભાષા/સામાજિક વિજ્ઞાન","કલા/કમ્પ્યુટર","વર્કશોપ/પ્રાયોગિક કામ"],["Science","Commerce","Arts","Technology","Vocational"]],
+["તમે કઈ સમસ્યા ઉકેલવા પસંદ કરશો?",["આરોગ્યની સમસ્યા","પૈસાનું આયોજન","સમાજમાં ન્યાય","નવી ડિઝાઇન/વાર્તા","ટેક્નિકલ ખામી"],["Science","Commerce","Arts","Arts","Vocational"]],
+["તમારી મજબૂત બાજુ કઈ છે?",["વિશ્લેષણ અને પ્રયોગ","ગણતરી અને આયોજન","વાતચીત અને સમજાવવું","કલ્પના અને સર્જનાત્મકતા","હાથથી કામ અને ટેક્નિકલ સમજ"],["Science","Commerce","Arts","Arts","Vocational"]],
+["ભવિષ્યમાં કયું વાતાવરણ ગમશે?",["લેબ/હોસ્પિટલ","ઓફિસ/બિઝનેસ","કોર્ટ/શાળા/સમાજ","સ્ટુડિયો/મીડિયા","વર્કશોપ/ટેક કંપની"],["Science","Commerce","Arts","Technology","Vocational"]]
+];
+function renderTest(){$("testQuestions").innerHTML=testQs.map((q,i)=>`<div class="q"><b>${i+1}. ${q[0]}</b>${q[1].map((a,j)=>`<label><input type="radio" name="t${i}" value="${j}"> ${a}</label>`).join("")}</div>`).join("");$("testResult").innerHTML=""}
+function submitTest(){let score={Science:0,Commerce:0,Arts:0,Technology:0,Vocational:0};for(let i=0;i<testQs.length;i++){let x=document.querySelector('input[name=t'+i+']:checked');if(!x){alert(t("કૃપા કરીને બધા પ્રશ્નોના જવાબ આપો.","Please answer all questions."));return}score[testQs[i][2][+x.value]]++}let best=Object.entries(score).sort((a,b)=>b[1]-a[1])[0][0];let matches=careers.filter(c=>c.cat===best).slice(0,3);stats.points+=20;save();$("testResult").innerHTML=`<div class="result"><h3>${t("તમારી મુખ્ય રુચિ: ","Your strongest interest: ")}${best}</h3><p>${t("આ ક્ષેત્રના વિકલ્પો તપાસો. આ પરિણામ માત્ર શરૂઆતનું માર્ગદર્શન છે.","Explore these pathways. This is an initial guide, not a final recommendation.")}</p>${matches.map(c=>`<p>${c.e} <b>${c.n}</b> – ${c.d}</p>`).join("")}<b>+20 points</b></div>`}
+const gameQs=[{q:"તમને કઈ પ્રવૃત્તિ વધુ રોમાંચક લાગે છે?",a:["નાનું રોબોટ બનાવવું","બજેટ તૈયાર કરવું","નાટક/પોસ્ટર બનાવવું"],r:["Technology","Commerce","Arts"]},{q:"તમને કઈ જગ્યાએ કામ કરવું ગમશે?",a:["હોસ્પિટલ અથવા લેબ","કંપની અથવા બેંક","સ્ટુડિયો અથવા શાળા"],r:["Science","Commerce","Arts"]},{q:"તમને કઈ ચેલેન્જ પસંદ છે?",a:["મશીનની ખામી શોધવી","નવો વ્યવસાય વિચારવો","સમાજની સમસ્યા પર કામ કરવું"],r:["Vocational","Commerce","Arts"]}];let gi=0;
+function renderGame(){let g=gameQs[gi];$("gameQuestion").textContent=(gi+1)+"/"+gameQs.length+" • "+g.q;$("gameBar").style.width=(gi/gameQs.length*100)+"%";$("gameOptions").innerHTML=g.a.map((a,i)=>`<button class="btn" style="display:block;width:100%;text-align:left;margin:8px 0" onclick="gameAnswer(${i})">${a}</button>`).join("");$("gameFeedback").classList.add("hide");$("nextGame").disabled=true}
+function gameAnswer(i){let g=gameQs[gi];$("gameFeedback").classList.remove("hide");$("gameFeedback").textContent=t("સરસ પસંદગી! સંબંધિત ક્ષેત્ર: ","Good choice! Related field: ")+g.r[i]+". "+t("વધુ જાણો અને તમારી રુચિ તપાસો.","Explore it and reflect on your interests.");stats.points+=10;save();$("nextGame").disabled=false}
+function nextGame(){gi=(gi+1)%gameQs.length;renderGame()}
+function openLesson(which){let is10=which==="10";$("lessonArea").innerHTML=`<div class="sectionbox" style="margin-top:18px"><h3>${is10?t("ધોરણ 10 પછી શું?","What after Class 10?"):t("ધોરણ 12 પછી શું?","What after Class 12?")}</h3><p>${is10?t("મુખ્ય માર્ગોમાં ધોરણ 11-12 (વિજ્ઞાન/કોમર્સ/આર્ટ્સ), ડિપ્લોમા પોલિટેકનિક, ITI અને વિવિધ કૌશલ્ય આધારિત કોર્સનો સમાવેશ થાય છે. દરેક માર્ગ માટે તમારી રુચિ, વિષયમાં પાયો, ખર્ચ, સંસ્થાની માન્યતા અને આગળના અભ્યાસની તક તપાસો.","Options include Classes 11–12 (Science/Commerce/Arts), polytechnic diploma, ITI and skill-based courses. Compare your interests, subject strengths, costs, institute recognition and future study options."):t("ધોરણ 12 પછી ડિગ્રી, પ્રોફેશનલ કોર્સ, ડિપ્લોમા, પ્રવેશ પરીક્ષા અને કૌશલ્ય તાલીમના વિકલ્પો છે. કોર્સની પાત્રતા, સમયગાળો, ફી અને સત્તાવાર પ્રવેશ સૂચના તપાસો.","After Class 12, options include degrees, professional courses, diplomas, entrance exams and skill training. Verify eligibility, duration, fees and official admission notices.")}</p><h4>${t("ઝડપી તપાસ યાદી","Quick checklist")}</h4><ul><li>${t("મારી રુચિ અને ક્ષમતા શું છે?","What are my interests and strengths?")}</li><li>${t("કોર્સ માન્ય છે અને પ્રવેશની શરતો શું છે?","Is the course recognised and what are its entry requirements?")}</li><li>${t("ફી, સ્કોલરશિપ અને મુસાફરી/હોસ્ટેલ ખર્ચ કેટલો છે?","What are fees, scholarships and travel/hostel costs?")}</li><li>${t("આગળના અભ્યાસ અને રોજગારના રસ્તા કયા છે?","What are the further-study and employment pathways?")}</li></ul><button class="btn primary" onclick="startQuiz()">${t("આ પાઠની ક્વિઝ આપો","Take lesson quiz")}</button></div>`}
+const quiz=[{q:"ધોરણ 10 પછી ટેક્નિકલ પ્રાયોગિક અભ્યાસનો એક વિકલ્પ કયો છે?",a:["ITI","MBBS","UPSC"],c:0,why:"ITI માં ટ્રેડ આધારિત કૌશલ્ય તાલીમ મળે છે."},{q:"MBBS પ્રવેશ માટે ભારતમાં સામાન્ય રીતે કઈ રાષ્ટ્રીય પરીક્ષા જરૂરી છે?",a:["NEET-UG","CAT","CLAT"],c:0,why:"MBBS માટે લાગુ નિયમો મુજબ NEET-UG પ્રવેશ પરીક્ષા છે."},{q:"કંપની સેક્રેટરી ક્ષેત્ર કઈ સંસ્થા સાથે જોડાયેલું છે?",a:["ICSI","ISRO","NTA"],c:0,why:"ICSI કંપની સેક્રેટરી વ્યવસાયનું વ્યાવસાયિક સંસ્થાન છે."}];let qi=0,qs=0;
+function startQuiz(){qi=0;qs=0;showQuizQ()}
+function showQuizQ(){let q=quiz[qi];$("lessonArea").innerHTML=`<div class="sectionbox" style="margin-top:16px"><span class="tag">Question ${qi+1}/${quiz.length}</span><h3>${q.q}</h3>${q.a.map((a,i)=>`<label style="display:block;margin:8px"><input type="radio" name="quiz" value="${i}"> ${a}</label>`).join("")}<button class="btn primary" onclick="answerQuiz()">જવાબ ચકાસો / Check answer</button><div id="quizFeedback"></div></div>`}
+function answerQuiz(){let v=document.querySelector('input[name=quiz]:checked');if(!v){alert("Choose an answer");return}let q=quiz[qi],ok=+v.value===q.c;if(ok)qs++;$("quizFeedback").innerHTML=`<div class="result">${ok?"✅ Correct":"ℹ️ Correct answer: "+q.a[q.c]}<br>${q.why}<br><button class="btn primary" onclick="nextQuiz()">${qi===quiz.length-1?"Finish":"Next"}</button></div>`}
+function nextQuiz(){if(qi<quiz.length-1){qi++;showQuizQ()}else{stats.quizzes++;stats.points+=qs*5;save();$("lessonArea").innerHTML=`<div class="result"><h3>Quiz complete!</h3><p>Score: ${qs}/${quiz.length}</p><p>+${qs*5} points</p></div>`}}
+function askBot(){let input=$("chatInput"),q=input.value.trim();if(!q)return;let chat=$("chat");chat.innerHTML+=`<div class="bubble me">${q.replace(/[<>&]/g,c=>({"<":"&lt;",">":"&gt;","&":"&amp;"}[c]))}</div>`;let s=q.toLowerCase(),ans;if(/neet|doctor|ડૉક્ટર|ડોક્ટર|મેડિકલ/.test(s))ans=t("ડૉક્ટર બનવા માટે સામાન્ય માર્ગ ધોરણ 11-12માં PCB, ત્યારબાદ NEET-UG અને માન્ય મેડિકલ કોલેજમાં MBBS છે. હાલની પાત્રતા અને પ્રવેશ નિયમો સત્તાવાર NTA/NMC સ્ત્રોતે તપાસો.","A common route is Class 11–12 with PCB, then NEET-UG and MBBS at a recognised medical college. Verify current eligibility and admission rules with official NTA/NMC sources.");else if(/diploma|ડિપ્લોમા|polytechnic/.test(s))ans=t("ધોરણ 10 પછી પોલિટેકનિક ડિપ્લોમા એક વિકલ્પ છે. ગુજરાતમાં સંબંધિત પ્રવેશ સત્તામંડળની તાજી સૂચના, શાખા, પાત્રતા અને ફી તપાસો.","A polytechnic diploma can be an option after Class 10. Check the latest Gujarat admission authority notice for branches, eligibility and fees.");else if(/ca|account|એકાઉન્ટ|કોમર્સ/.test(s))ans=t("કોમર્સમાં CA, CS, CMA, B.Com, Economics, Banking અને Business જેવા માર્ગ છે. CA માટે ICAI ની હાલની નોંધણી અને પરીક્ષા શરતો તપાસો.","Commerce pathways include CA, CS, CMA, B.Com, Economics, Banking and Business. Check ICAI's current registration and exam requirements for CA.");else if(/science|વિજ્ઞાન|stream/.test(s))ans=t("વિજ્ઞાન પ્રવાહમાં PCB આરોગ્ય અને જીવનવિજ્ઞાન તરફ, જ્યારે PCM ઇજનેરી અને ભૌતિક/ગણિત આધારિત ક્ષેત્રો તરફ માર્ગ આપે છે. તમારી રુચિ અને વિષયની તૈયારી ધ્યાનમાં લો.","Science with PCB can lead toward health and life sciences; PCM can lead toward engineering and maths/physics-based fields. Consider your interests and subject readiness.");else if(/arts|આર્ટ્સ|humanities/.test(s))ans=t("આર્ટ્સ/હ્યુમેનિટીઝમાંથી કાયદો, શિક્ષણ, મનોવિજ્ઞાન, સિવિલ સર્વિસ, પત્રકારત્વ, ડિઝાઇન અને સામાજિક વિજ્ઞાન જેવા ક્ષેત્રો ખુલ્લા છે.","Arts/Humanities can lead to law, teaching, psychology, civil services, journalism, design and social sciences.");else ans=t("તમારી રુચિ, પસંદના વિષયો અને તમને ગમતું કામ જણાવશો તો હું સંબંધિત ક્ષેત્રો સૂચવી શકું. Career Library માં દરેક ક્ષેત્રનો અભ્યાસ માર્ગ જુઓ. આ ડેમો સહાયક છે; વ્યક્તિગત AI માટે આગળ API/backend જોડવાનું રહેશે.","Tell me your interests, favourite subjects and the kind of work you enjoy, and I can point you to relevant fields. Explore pathways in the Career Library. This is a demo; live personalised AI requires an API/backend.");chat.innerHTML+=`<div class="bubble">${ans}</div>`;input.value="";chat.scrollTop=chat.scrollHeight}
+$("chatInput").addEventListener("keydown",e=>{if(e.key==="Enter")askBot()});
+function downloadPoster(i){let titles=["વિજ્ઞાનથી શોધો ભવિષ્યના રસ્તા!","વિચારને આપો વ્યવસાયની ઉડાન!","તમારી સર્જનાત્મકતા તમારી ઓળખ!"];let colors=[["#f97316","#7c3aed"],["#0f9f86","#2563eb"],["#0e7490","#7c3aed"]];let c=document.createElement("canvas");c.width=1080;c.height=1350;let x=c.getContext("2d"),g=x.createLinearGradient(0,0,1080,1350);g.addColorStop(0,colors[i][0]);g.addColorStop(1,colors[i][1]);x.fillStyle=g;x.fillRect(0,0,1080,1350);x.fillStyle="#ffffff";x.textAlign="center";x.font="bold 58px sans-serif";x.fillText("CAREER UDAAN",540,160);x.font="bold 86px sans-serif";let lines=titles[i].match(/.{1,16}/g)||[titles[i]];lines.forEach((l,j)=>x.fillText(l,540,480+j*125));x.font="42px sans-serif";x.fillText(["SCIENCE • MEDICAL • ENGINEERING","COMMERCE • BUSINESS • FINANCE","ARTS • DESIGN • HUMANITIES"][i],540,1000);x.font="36px sans-serif";x.fillText("LEARN • EXPLORE • CHOOSE • GROW",540,1160);let a=document.createElement("a");a.download="career-udaan-poster-"+(i+1)+".png";a.href=c.toDataURL("image/png");a.click()}
+
+let schoolStudents=JSON.parse(localStorage.getItem("cu_school_students")||"[]");
+function safeText(s){return String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function addSchoolStudent(){
+ const name=$("studentName").value.trim(); if(!name){alert(t("વિદ્યાર્થીનું નામ લખો.","Enter the student name."));return}
+ schoolStudents.push({name,cls:$("studentClass").value,interest:$("studentInterest").value,note:$("studentNote").value.trim()});
+ localStorage.setItem("cu_school_students",JSON.stringify(schoolStudents));
+ $("studentName").value="";$("studentNote").value="";renderSchool();
+}
+function removeSchoolStudent(i){schoolStudents.splice(i,1);localStorage.setItem("cu_school_students",JSON.stringify(schoolStudents));renderSchool()}
+function renderSchool(){
+ if(!$("schoolRows"))return;
+ $("schoolName").value=localStorage.getItem("cu_school_name")||"";
+ $("schoolTaluka").value=localStorage.getItem("cu_school_taluka")||"";
+ $("schoolName").onchange=()=>localStorage.setItem("cu_school_name",$("schoolName").value);
+ $("schoolTaluka").onchange=()=>localStorage.setItem("cu_school_taluka",$("schoolTaluka").value);
+ $("schoolRows").innerHTML=schoolStudents.map((s,i)=>`<tr><td style="padding:9px;border-bottom:1px solid var(--line)">${safeText(s.name)}</td><td style="padding:9px;border-bottom:1px solid var(--line)">${safeText(s.cls)}</td><td style="padding:9px;border-bottom:1px solid var(--line)">${safeText(s.interest)}</td><td style="padding:9px;border-bottom:1px solid var(--line)">${safeText(s.note)}</td><td><button class="btn" onclick="removeSchoolStudent(${i})">✕</button></td></tr>`).join("");
+ $("schoolEmpty").classList.toggle("hide",schoolStudents.length>0);
+ $("schoolTotal").textContent=schoolStudents.length;
+ $("school10").textContent=schoolStudents.filter(s=>s.cls==="10").length;
+ $("school11").textContent=schoolStudents.filter(s=>String(s.cls).startsWith("11")).length;
+ $("school12").textContent=schoolStudents.filter(s=>String(s.cls).startsWith("12")).length;
+}
+function exportSchoolCSV(){
+ const rows=[["Name","Class","Interest","Note"],...schoolStudents.map(s=>[s.name,s.cls,s.interest,s.note])];
+ const csv=rows.map(r=>r.map(v=>'"'+String(v||"").replace(/"/g,'""')+'"').join(",")).join("\\n");
+ const blob=new Blob(["\\ufeff"+csv],{type:"text/csv;charset=utf-8"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download="career-udaan-school-students.csv";a.click();URL.revokeObjectURL(url);
+}
+
+
+// Career Udaan V3 Supabase integration. Never put a service_role key here.
+const V3_SUPABASE_URL = "https://bgcscjcnxlgztrliqxct.supabase.co";
+const V3_SUPABASE_ANON_KEY = "sb_publishable_MHlTWVvSPDabHJ1K6o1_xA_Nlx5T5xQ";
+let v3Client = null;
+let v3CurrentProfile = null;
+function v3Configured(){return V3_SUPABASE_URL.startsWith("https://")&&!V3_SUPABASE_URL.includes("PASTE_")&&V3_SUPABASE_ANON_KEY.length>30&&!V3_SUPABASE_ANON_KEY.includes("PASTE_")&&window.supabase;}
+function v3Message(msg){const el=$("v3Message");if(el)el.textContent=msg;}
+function v3Escape(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+async function v3Init(){
+ if(!v3Configured()){$("cloudStatus").textContent="Not configured — Supabase URL/Anon Key જરૂરી છે." ;v3Message("Setup guide અનુસરો: Supabase project બનાવો, SQL ચલાવો અને URL/Anon Key index.html માં ઉમેરો.");return;}
+ v3Client=window.supabase.createClient(V3_SUPABASE_URL,V3_SUPABASE_ANON_KEY);
+ $("cloudStatus").textContent="Supabase client configured";
+ await v3LoadSchools();
+ const {data:{session}}=await v3Client.auth.getSession();if(session)await v3LoadDashboard();
+ v3Client.auth.onAuthStateChange((_event,session)=>{if(session)setTimeout(v3LoadDashboard,0);else v3ResetDashboard();});
+}
+async function v3LoadSchools(){
+ if(!v3Client)return;const sel=$("signupSchool");
+ const {data,error}=await v3Client.from("schools").select("id,name,district,taluka").order("name");
+ if(error){sel.innerHTML='<option value="">શાળાઓ ઉપલબ્ધ નથી</option>';return;}
+ sel.innerHTML='<option value="">શાળા પસંદ કરો / Select school</option>'+(data||[]).map(s=>`<option value="${s.id}">${v3Escape(s.name)} — ${v3Escape(s.taluka||s.district||"")}</option>`).join("");
+}
+async function v3SignUp(){
+ if(!v3Client){v3Message("પહેલાં Supabase setup પૂર્ણ કરો.");return;}
+ const name=$("signupName").value.trim(),email=$("signupEmail").value.trim(),password=$("signupPassword").value,role=$("signupRole").value,school_id=$("signupSchool").value;
+ if(!name||!email||password.length<8){v3Message("નામ, સાચું Email અને ઓછામાં ઓછા 8 અક્ષરનો Password દાખલ કરો.");return;}
+ if(role==="student"&&!school_id){v3Message("વિદ્યાર્થી માટે શાળા પસંદ કરો.");return;}
+ const {data,error}=await v3Client.auth.signUp({email,password,options:{data:{full_name:name,role,school_id:role==="student"?school_id:null}}});
+ if(error){v3Message(error.message);return;}
+ v3Message(role==="teacher"?"Teacher Registration મળી ગયું છે. Admin મંજૂરી આપે ત્યાં સુધી તમારું Account Pending રહેશે.":(data.session?"Account બન્યું. Dashboard લોડ થઈ રહ્યું છે.":"Account request બની. Email verification પૂર્ણ કરીને Login કરો."));
+}
+async function v3SignIn(){
+ if(!v3Client){v3Message("પહેલાં Supabase setup પૂર્ણ કરો.");return;}
+ const {error}=await v3Client.auth.signInWithPassword({email:$("authEmail").value.trim(),password:$("authPassword").value});
+ if(error){v3Message(error.message);return;}await v3LoadDashboard();
+}
+async function v3SignOut(){if(v3Client)await v3Client.auth.signOut();v3ResetDashboard();}
+function v3ResetDashboard(){v3CurrentProfile=null;$("v3Welcome").textContent="Dashboard";$("v3Role").textContent="Login કર્યા પછી તમારી ભૂમિકા પ્રમાણે માહિતી દેખાશે.";$("v3Dashboard").innerHTML='<p class="muted">હજુ Login નથી.</p>';}
+async function v3LoadDashboard(){
+ if(!v3Client)return;const {data:{user}}=await v3Client.auth.getUser();if(!user)return;
+ const {data:profile,error}=await v3Client.from("profiles").select("id,full_name,role,school_id,schools(name)").eq("id",user.id).single();
+ if(error){v3Message("Profile load error: "+error.message);return;}v3CurrentProfile=profile;
+ $("v3Welcome").textContent="નમસ્તે, "+profile.full_name;$("v3Role").textContent=(profile.role==="admin"?"Administrator • સમગ્ર પ્લેટફોર્મનું સંચાલન":profile.role==="teacher"?"Teacher Portal • "+(profile.schools?.name||"તમારી શાળા"):profile.role==="student"?"Student Portal • તમારી કારકિર્દીની સફર":"Role: "+profile.role);
+ if(profile.role==="admin")await v3RenderAdmin();else if(profile.role==="teacher")await v3RenderTeacher(profile);else if(profile.role==="pending_teacher")await v3RenderPendingTeacher(profile);else if(profile.role==="student")await v3RenderStudent(profile);else $("v3Dashboard").innerHTML='<div class="result">આ Accountની Role માન્ય નથી. Adminનો સંપર્ક કરો.</div>';
+ v3Message("Cloud account connected. Role-based access policies database પર લાગુ છે.");
+}
+async function v3RenderAdmin(){
+ const [{count:schools},{count:students},{count:teachers}]=await Promise.all([
+ v3Client.from("schools").select("*",{count:"exact",head:true}),
+ v3Client.from("profiles").select("*",{count:"exact",head:true}).eq("role","student"),
+ v3Client.from("profiles").select("*",{count:"exact",head:true}).eq("role","teacher")]);
+ const {data:rows,error:schoolError}=await v3Client.from("schools").select("id,name,district,taluka").order("name");
+ const {data:pending,error:pendingError}=await v3Client.from("profiles").select("id,full_name,created_at").eq("role","pending_teacher").order("created_at");
+ const pendingRows=pending||[];
+ $("v3Dashboard").innerHTML=`
+ <div class="dash-stats">
+  <div class="dash-stat"><div class="ico">🏫</div><div><strong>${schools||0}</strong><span>કુલ શાળાઓ</span></div></div>
+  <div class="dash-stat"><div class="ico">🎓</div><div><strong>${students||0}</strong><span>કુલ વિદ્યાર્થીઓ</span></div></div>
+  <div class="dash-stat"><div class="ico">👩‍🏫</div><div><strong>${teachers||0}</strong><span>મંજૂર શિક્ષકો</span></div></div>
+  <div class="dash-stat"><div class="ico">⏳</div><div><strong>${pendingRows.length}</strong><span>મંજૂરી બાકી</span></div></div>
+ </div>
+ <div class="dash-panel"><div class="dash-panel-head"><h3>👩‍🏫 શિક્ષક મંજૂરી</h3><span class="tag">${pendingRows.length} Pending</span></div>
+ ${schoolError?`<div class="result">School list error: ${v3Escape(schoolError.message)}</div>`:""}
+ ${pendingError?`<div class="result">Pending Teacher યાદી લોડ થઈ શકી નથી: ${v3Escape(pendingError.message)}</div>`:
+ pendingRows.length?pendingRows.map(t=>`<div class="result" style="margin:10px 0"><b>${v3Escape(t.full_name)}</b><div class="muted">Registration: ${new Date(t.created_at).toLocaleString()}</div><div class="dash-form-grid" style="margin-top:10px"><select class="field" id="approveSchool_${t.id}"><option value="">શાળા પસંદ કરો</option>${(rows||[]).map(sc=>`<option value="${sc.id}">${v3Escape(sc.name)} — ${v3Escape(sc.taluka||sc.district||"")}</option>`).join("")}</select><button class="btn primary" onclick="v3ApproveTeacher('${t.id}')">✓ Approve Teacher</button></div></div>`).join(""):'<div class="dash-empty">✅ હાલમાં કોઈ Pending Teacher નથી.</div>'}
+ </div>
+ <div class="dash-panel"><h3>➕ નવી શાળા ઉમેરો</h3><div class="dash-form-grid"><input class="field" id="v3SchoolName" placeholder="School name"><input class="field" id="v3District" placeholder="District"><input class="field" id="v3Taluka" placeholder="Taluka"><input class="field" id="v3SchoolCode" placeholder="Unique school code"></div><button class="btn primary" style="margin-top:12px" onclick="v3AddSchool()">＋ Add school</button></div>
+ <div class="dash-panel"><div class="dash-panel-head"><h3>🏫 Central School Directory</h3><span class="tag">${(rows||[]).length} Schools</span></div>${schoolError?`<div class="result">${v3Escape(schoolError.message)}</div>`:`<div style="overflow:auto"><table class="dash-table"><tr><th>શાળા</th><th>જિલ્લો</th><th>તાલુકો</th></tr>${(rows||[]).map(r=>`<tr><td><b>${v3Escape(r.name)}</b></td><td>${v3Escape(r.district||"-")}</td><td>${v3Escape(r.taluka||"-")}</td></tr>`).join("")}</table></div>`}</div>`;
+}
+async function v3RenderPendingTeacher(profile){
+ $("v3Dashboard").innerHTML=`<div class="result"><h3>Teacher Registration Pending</h3><p>તમારી Teacher Registration મળી ગઈ છે. Admin તમારી વિગતો અને School તપાસીને મંજૂરી આપશે. મંજૂરી મળ્યા પછી Logout કરીને ફરી Login કરો.</p></div>`;
+}
+async function v3ApproveTeacher(teacherId){
+ const select=$("approveSchool_"+teacherId);
+ const schoolId=select?.value;
+ if(!schoolId){v3Message("Approve કરતાં પહેલાં School પસંદ કરો.");return;}
+ const {error}=await v3Client.rpc("approve_pending_teacher",{p_teacher_id:teacherId,p_school_id:schoolId});
+ if(error){v3Message("Approval નિષ્ફળ: "+error.message);return;}
+ v3Message("Teacher સફળતાપૂર્વક Approve થયો.");
+ await v3LoadDashboard();
+}
+async function v3AddSchool(){
+ const name=$("v3SchoolName").value.trim(),district=$("v3District").value.trim(),taluka=$("v3Taluka").value.trim(),code=$("v3SchoolCode").value.trim().toUpperCase();
+ if(!name||!code){v3Message("School name અને unique code જરૂરી છે.");return;}
+ const {error}=await v3Client.from("schools").insert({name,district,taluka,code});if(error){v3Message(error.message);return;}
+ await v3LoadSchools();await v3RenderAdmin();v3Message("School successfully added.");
+}
+async function v3RenderTeacher(profile){
+ const {data:students,error}=await v3Client.from("profiles").select("id,full_name,created_at").eq("role","student").eq("school_id",profile.school_id).order("full_name");
+ if(error){$("v3Dashboard").textContent=error.message;return;}const list=students||[];const ids=list.map(s=>s.id);let records=[];
+ if(ids.length){const res=await v3Client.from("career_records").select("student_id,interest,preferred_stream,created_at").in("student_id",ids).order("created_at",{ascending:false});records=res.data||[];}
+ const submitted=new Set(records.map(r=>r.student_id)).size;
+ $("v3Dashboard").innerHTML=`<div class="dash-stats"><div class="dash-stat"><div class="ico">🎓</div><div><strong>${list.length}</strong><span>કુલ વિદ્યાર્થીઓ</span></div></div><div class="dash-stat"><div class="ico">📋</div><div><strong>${submitted}</strong><span>Career Profile પૂર્ણ</span></div></div><div class="dash-stat"><div class="ico">⌛</div><div><strong>${Math.max(0,list.length-submitted)}</strong><span>બાકી Profile</span></div></div></div>
+ <div class="dash-panel"><div class="dash-panel-head"><h3>👨‍🎓 તમારી શાળાના વિદ્યાર્થીઓ</h3><span class="tag">${list.length} Students</span></div>${list.length?`<div style="overflow:auto"><table class="dash-table"><tr><th>વિદ્યાર્થીનું નામ</th><th>મુખ્ય રુચિ</th><th>અભ્યાસ માર્ગ</th><th>સ્થિતિ</th></tr>${list.map(s=>{const r=records.find(x=>x.student_id===s.id);return `<tr><td><b>${v3Escape(s.full_name)}</b></td><td>${v3Escape(r?.interest||"-")}</td><td>${v3Escape(r?.preferred_stream||"-")}</td><td>${r?'<span class="tag">✓ Submitted</span>':'<span class="tag">Pending</span>'}</td></tr>`}).join("")}</table></div>`:'<div class="dash-empty">હાલમાં આ શાળામાં કોઈ વિદ્યાર્થી નોંધાયેલ નથી.</div>'}</div>`;
+}
+let v3EditingCareerId = null;
+async function v3RenderStudent(profile){
+ const {data:records,error}=await v3Client.from("career_records").select("id,interest,preferred_stream,notes,created_at").eq("student_id",profile.id).order("created_at",{ascending:false});
+ if(error){$("v3Dashboard").textContent="Career Profile લોડ કરવામાં સમસ્યા: "+error.message;return;}
+ const interests=["Science","Commerce","Arts / Humanities","Technology","Design","Vocational / ITI","Sports","Other"];
+ const streams=["Science (PCM)","Science (PCB)","General Science","Commerce","Arts / Humanities","Diploma Engineering","ITI","Vocational Course","Design / Fine Arts","Sports / Physical Education","Other"];
+ $("v3Dashboard").innerHTML=`<div class="dash-stats"><div class="dash-stat"><div class="ico">🧭</div><div><strong>મારી</strong><span>Career Journey</span></div></div><div class="dash-stat"><div class="ico">🎯</div><div><strong>${records.length?"Saved":"Start"}</strong><span>Career Profile Status</span></div></div></div><div class="dash-panel"><h3>🎓 મારી Career Profile</h3>
+ <p class="muted">નીચે આપેલા વિકલ્પોમાંથી પસંદ કરો. અહીં લખવાની જરૂર નથી.</p>
+ <label class="muted" for="v3Interest">મારી રુચિ / Interest</label>
+ <select class="field" id="v3Interest">${interests.map(x=>`<option value="${x}">${x}</option>`).join("")}</select>
+ <label class="muted" for="v3Stream">મારો પસંદગીનો અભ્યાસ માર્ગ / Preferred stream</label>
+ <select class="field" id="v3Stream">${streams.map(x=>`<option value="${x}">${x}</option>`).join("")}</select>
+ <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px"><button class="btn primary" id="v3CareerSaveBtn" onclick="v3SaveCareer()">Save / સેવ કરો</button><button class="btn" id="v3CareerCancelBtn" style="display:none" onclick="v3CancelCareerEdit()">Cancel / રદ કરો</button></div>
+ <div id="v3CareerSaveStatus" class="result" style="display:none;margin-top:10px"></div>
+ <h3 style="margin-top:20px">મારી સેવ કરેલી Career Profile</h3>
+ ${(records||[]).map(r=>`<div class="result"><b>${v3Escape(r.interest)}</b> · ${v3Escape(r.preferred_stream)}<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"><button class="btn primary" onclick="v3EditCareer('${r.id}','${encodeURIComponent(r.interest)}','${encodeURIComponent(r.preferred_stream)}')">Edit / સુધારો</button><button class="btn" style="background:#b42318;color:white" onclick="v3DeleteCareer('${r.id}')">Delete / કાઢી નાખો</button></div></div>`).join("")||'<div class="dash-empty">હજુ કોઈ Career Profile સેવ નથી. ઉપરથી તમારી પસંદગી સેવ કરો.</div>'}</div>`;
+}
+function v3CareerStatus(msg){const el=$("v3CareerSaveStatus");if(el){el.style.display="block";el.textContent=msg;}}
+function v3EditCareer(id,interest,stream){v3EditingCareerId=id;$("v3Interest").value=decodeURIComponent(interest);$("v3Stream").value=decodeURIComponent(stream);$("v3CareerSaveBtn").textContent="Update / સુધારો સેવ કરો";$("v3CareerCancelBtn").style.display="inline-block";v3CareerStatus("Edit mode: ફેરફાર કરીને Update દબાવો.");}
+function v3CancelCareerEdit(){v3EditingCareerId=null;$("v3CareerSaveBtn").textContent="Save / સેવ કરો";$("v3CareerCancelBtn").style.display="none";v3CareerStatus("Edit રદ થયું.");}
+async function v3SaveCareer(){
+ const btn=$("v3CareerSaveBtn");
+ try{
+  if(!v3Client)throw new Error("Supabase સાથે કનેક્શન ઉપલબ્ધ નથી. ફરી Login કરો.");
+  if(btn){btn.disabled=true;btn.textContent="Saving...";}
+  v3CareerStatus("તમારી માહિતી સેવ થઈ રહી છે...");
+  const {data:userData,error:userError}=await v3Client.auth.getUser();if(userError)throw userError;
+  const user=userData?.user;if(!user)throw new Error("Login session મળી નથી. ફરી Login કરો.");
+  const {data:profile,error:profileError}=await v3Client.from("profiles").select("school_id,role").eq("id",user.id).single();if(profileError)throw profileError;
+  if(!profile||profile.role!=="student")throw new Error("આ Account Student તરીકે માન્ય નથી.");
+  if(!profile.school_id)throw new Error("તમારા Student Account સાથે School જોડાયેલી નથી. Adminનો સંપર્ક કરો.");
+  const values={interest:$("v3Interest").value,preferred_stream:$("v3Stream").value};
+  let result;
+  if(v3EditingCareerId){result=await v3Client.from("career_records").update(values).eq("id",v3EditingCareerId).eq("student_id",user.id);}
+  else{result=await v3Client.from("career_records").insert({student_id:user.id,school_id:profile.school_id,...values});}
+  if(result.error)throw result.error;
+  v3EditingCareerId=null;await v3LoadDashboard();
+  const msg=$("v3CareerSaveStatus");if(msg){msg.style.display="block";msg.textContent="Career Profile સફળતાપૂર્વક સેવ થઈ.";}
+ }catch(err){v3CareerStatus("Save/Update નિષ્ફળ: "+(err?.message||String(err)));console.error("Career Udaan save error:",err);}
+ finally{if(btn){btn.disabled=false;btn.textContent=v3EditingCareerId?"Update / સુધારો સેવ કરો":"Save / સેવ કરો";}}
+}
+
+async function v3DeleteCareer(recordId){
+ if(!confirm("શું તમે આ Career Profile કાયમ માટે કાઢી નાખવા માંગો છો? / Delete this career profile permanently?"))return;
+ const showStatus=(msg)=>{let el=$("v3CareerSaveStatus");if(!el){el=document.createElement("div");el.id="v3CareerSaveStatus";el.className="result";$ ("v3Dashboard").insertBefore(el,$("v3Dashboard").firstChild);}el.textContent=msg;};
+ try{
+  const {data:userData,error:userError}=await v3Client.auth.getUser();if(userError)throw userError;
+  const user=userData?.user;if(!user)throw new Error("Login session મળી નથી. ફરી Login કરો.");
+  const {error}=await v3Client.from("career_records").delete().eq("id",recordId).eq("student_id",user.id);
+  if(error)throw error;
+  showStatus("Career Profile કાઢી નાખવામાં આવી.");
+  await v3LoadDashboard();
+ }catch(err){showStatus("Delete નિષ્ફળ: "+(err?.message||String(err)));console.error("Career Udaan delete error:",err);}
+}
+
+
+const ccQuestions=[
+ {q:"તમે કઈ પ્રવૃત્તિ કરવાનું પસંદ કરશો?",a:[["વસ્તુઓ બનાવવી અથવા મશીન સુધારવું","R"],["વિજ્ઞાનના પ્રશ્નો તપાસવા અને પ્રયોગ કરવો","I"],["ચિત્ર, સંગીત કે ડિઝાઇન બનાવવી","A"],["કોઈને શીખવવું અથવા મદદ કરવી","S"],["ટીમનું નેતૃત્વ કરીને યોજના રજૂ કરવી","E"],["માહિતી ગોઠવવી અને રેકોર્ડ રાખવો","C"]]},
+ {q:"ખાલી સમયમાં તમને શું વધુ ગમે?",a:[["બાગકામ, સાધનો કે બહારની કામગીરી","R"],["પઝલ, ગણિત કે વૈજ્ઞાનિક શોધ","I"],["લેખન, અભિનય કે સર્જનાત્મક કામ","A"],["મિત્રને વિષય સમજાવવો","S"],["કાર્યક્રમ ગોઠવવો અને લોકોને જોડવા","E"],["યાદી, હિસાબ કે ફાઇલ ગોઠવવી","C"]]},
+ {q:"શાળાના પ્રોજેક્ટમાં કઈ જવાબદારી પસંદ કરશો?",a:[["મોડેલ બનાવવું","R"],["માહિતીનું વિશ્લેષણ કરવું","I"],["પોસ્ટર અને પ્રસ્તુતિ ડિઝાઇન કરવી","A"],["જૂથના સભ્યોને મદદ કરવી","S"],["જૂથનું સંચાલન કરવું","E"],["સમયપત્રક અને નોંધો જાળવવી","C"]]},
+ {q:"કઈ સમસ્યા ઉકેલવામાં તમને આનંદ આવે?",a:[["તૂટેલી વસ્તુને કાર્યરત બનાવવી","R"],["સમસ્યાનું કારણ શોધવું","I"],["નવો અને અલગ વિચાર લાવવો","A"],["કોઈની મુશ્કેલી સમજવી","S"],["લોકોને એક લક્ષ્ય માટે પ્રેરિત કરવું","E"],["ગૂંચવાયેલા આંકડા ગોઠવવા","C"]]},
+ {q:"તમને કયા પ્રકારનું કાર્યસ્થળ ગમે?",a:[["વર્કશોપ અથવા ખુલ્લું કાર્યસ્થળ","R"],["લેબોરેટરી અથવા સંશોધન સ્થળ","I"],["સ્ટુડિયો અથવા સર્જનાત્મક જગ્યા","A"],["શાળા, હોસ્પિટલ અથવા સમુદાય કેન્દ્ર","S"],["ઓફિસ જ્યાં આયોજન અને નિર્ણય લેવાય","E"],["વ્યવસ્થિત ઓફિસ અને ડેટા સેન્ટર","C"]]},
+ {q:"કઈ સફળતા તમને વધુ સંતોષ આપે?",a:[["પોતાના હાથથી ઉપયોગી વસ્તુ બનાવવી","R"],["કઠિન પ્રશ્નનો જવાબ શોધવો","I"],["મૂળભૂત અને સુંદર રચના કરવી","A"],["બીજાના વિકાસમાં મદદ કરવી","S"],["ટીમનું લક્ષ્ય પ્રાપ્ત કરાવવું","E"],["કામ ચોકસાઈથી પૂર્ણ કરવું","C"]]}
+];
+const ccNames={R:"Realistic – Doers (કામ કરીને શીખનાર)",I:"Investigative – Thinkers (વિચારક અને તપાસકર્તા)",A:"Artistic – Creators (સર્જનાત્મક)",S:"Social – Helpers (મદદરૂપ)",E:"Enterprising – Persuaders (નેતૃત્વ અને પ્રેરણા)",C:"Conventional – Organizers (આયોજન અને વ્યવસ્થા)"};
+function ccRenderQuiz(){
+ const host=document.getElementById("ccQuiz");if(!host)return;
+ host.innerHTML=ccQuestions.map((q,i)=>`<div class="cc-question"><p>${i+1}. ${q.q}</p>${q.a.map((a,j)=>`<label><input type="radio" name="ccq${i}" value="${a[1]}"> ${a[0]}</label>`).join("")}</div>`).join("");
+}
+function ccShowResult(){
+ const scores={R:0,I:0,A:0,S:0,E:0,C:0};let answered=0;
+ ccQuestions.forEach((q,i)=>{const pick=document.querySelector(`input[name="ccq${i}"]:checked`);if(pick){scores[pick.value]++;answered++;}});
+ const box=document.getElementById("ccResult");box.style.display="block";
+ if(answered<ccQuestions.length){box.textContent=`કૃપા કરીને બધા ${ccQuestions.length} પ્રશ્નોના જવાબ આપો. હાલ ${answered} જવાબ મળ્યા છે.`;return;}
+ const ranked=Object.entries(scores).sort((a,b)=>b[1]-a[1]);const top=ranked.slice(0,3);
+ box.innerHTML=`<h3>તમારી રુચિના મુખ્ય ક્ષેત્રો</h3><p>${top.map(([k,v])=>`${ccNames[k]} (${v})`).join("<br>")}</p><p>આ પરિણામ તમારી પસંદનો પ્રારંભિક સંકેત છે. વિષય અથવા કારકિર્દી પસંદ કરતાં પહેલાં તમારી ક્ષમતા, શૈક્ષણિક પરિણામ, ઉપલબ્ધ અભ્યાસક્રમ અને માર્ગદર્શકની સલાહ પણ ધ્યાનમાં લો.</p>`;
+}
+function ccBuildPlan(){
+ const goal=document.getElementById("ccGoal").value,deadline=document.getElementById("ccDeadline").value,stream=document.getElementById("ccStream").value;
+ const challenges=[...document.querySelectorAll('input[name="ccChallenge"]:checked')].map(x=>x.value);
+ const skills=[...document.querySelectorAll('input[name="ccSkill"]:checked')].map(x=>x.value);
+ const box=document.getElementById("ccPlan");box.style.display="block";
+ if(!goal||!deadline||!stream){box.textContent="કૃપા કરીને અભ્યાસ માર્ગ, લક્ષ્ય અને સમયમર્યાદા પસંદ કરો.";return;}
+ box.innerHTML=`<h3>તમારો વ્યક્તિગત એક્શન પ્લાન</h3><p><b>અભ્યાસ માર્ગ:</b> ${stream}</p><p><b>લક્ષ્ય:</b> ${goal}</p><p><b>સમયમર્યાદા:</b> ${deadline}</p><p><b>પડકારો:</b> ${challenges.length?challenges.join(", "):"હજુ પસંદ કર્યા નથી"}</p><p><b>વિકસાવવાના કૌશલ્યો:</b> ${skills.length?skills.join(", "):"હજુ પસંદ કર્યા નથી"}</p><p>દર અઠવાડિયે પ્રગતિ તપાસો, જરૂર પડે ત્યારે યોજના સુધારો અને મુશ્કેલી આવે તો શિક્ષક અથવા પરિવારનો સહયોગ લો.</p>`;
+}
+ccRenderQuiz();
+
+applyLang();
+renderSchool();
+v3Init();
+</script></body></html>
